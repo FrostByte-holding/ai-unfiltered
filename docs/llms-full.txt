@@ -647,6 +647,12 @@
 - URL: https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/
 - Summary: November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.
 
+### AnyCam: Anything Can Represent Camera for Video Generation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.34944
+- Summary: Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are...
+
 ### Tracking Any Point with Agentic Visual Reasoning
 - Source: HF Daily Papers
 - Category: open-source
@@ -1384,6 +1390,12 @@
 - URL: https://tldr.takara.ai/p/2611.32299
 - Summary: Reference-guided photographic color grading helps users realize their aesthetic intent by selectively drawing on the color and tonal characteristics of a reference photograph. Doing so requires understanding which characteristics users wish to adopt and translating these preferences into...
 
+### StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.32281
+- Summary: In fitness and sports training, timely action quality assessment (AQA) is essential for learners to identify and correct technical errors during movement execution. However, most AQA methods assess completed performances, limiting their ability to provide timely feedback. Streaming methods...
+
 ### MYSTIQUE: Few-Shot Facial Identity Transfer with Performance Preservation
 - Source: HF Daily Papers
 - Category: open-source
@@ -1657,6 +1669,12 @@
 
 ## 2026-11-23
 
+### Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.31589
+- Summary: Vision Transformers (ViTs) have achieved strong performance across computer vision tasks, but the quality of their learned representations differs drastically depending on the training paradigm. While self-supervised ViTs often demonstrate emergent properties, such as object-aligned patch...
+
 ### ChinAI #383: China’s struggling robotics companies
 - Source: ChinAI Newsletter
 - Category: chinese-ai
@@ -1752,6 +1770,12 @@
 - URL: https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html
 - Summary: N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) flaw. It allowed a user...
 
+### Quantizing Diffusion LLMs under Parallel Decoding: Commitment Risk and the Parallelism Tax
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.30587
+- Summary: Diffusion large language models (dLLMs) are served with accelerated decoders that cache context and commit, in one step, every masked position whose confidence clears a threshold. Yet post-training quantization of dLLMs has so far been calibrated and evaluated under fixed-step samplers without...
+
 ### AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos
 - Source: Security Week
 - Category: security
@@ -1775,6 +1799,12 @@
 - Category: security
 - URL: https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/
 - Summary: CrowdStrike expects the combined company to have more than $10 billion in annual recurring revenue. The post CrowdStrike to Acquire Zscaler in $43.9 Billion Deal appeared first on SecurityWeek.
+
+### AXE: AlpaSim E2E Closed Loop Challenge Technical Report
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.30511
+- Summary: This report presents a comprehensive pipeline for developing an end-to-end (E2E) autonomous driving model for the Physical AI AV Track. The framework consists of data curation, HD map auto-labelling, data-driven imitation learning, and simulator-based reinforcement learning. To ensure safety in the...
 
 ### Elevated errors for multiple models
 - Source: Anthropic Status
@@ -2990,34 +3020,4 @@
 - Category: research
 - URL: https://arxiv.org/abs/2611.23242
 - Summary: arXiv:2611.23242v1 Announce Type: new Abstract: Spiking Neural Networks (SNNs) offer theoretical energy-efficiency advantages over conventional deep networks, but realizing these advantages on vision tasks requires sparse spike representations that naive rate-coding methods fail to provide. We...
-
-### Goemans's Unsplittable-Flow Conjecture: The Anatomy of AI-Assisted Counterexample Discovery
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2611.23244
-- Summary: arXiv:2611.23244v1 Announce Type: new Abstract: Goemans conjectured that any fractional single-source flow could be converted into an unsplittable flow without increasing total cost and while increasing any arc load by at most the largest demand. Recently, Dmitry Rybin announced a seven-vertex...
-
-### Response-Relevant Information Is Not Sufficient for Neural Training-State Equivalence
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2611.23245
-- Summary: arXiv:2611.23245v1 Announce Type: new Abstract: Response-relevant information is not sufficient evidence that two neural networks are in the same training state. We define training-state equivalence operationally: two checkpoints are equivalent, relative to an intervention family and horizon, if...
-
-### Prioritize, Don't Decide: What We Learned Auditing a Deployed Human-in-the-Loop CV Sorter
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2611.23359
-- Summary: arXiv:2611.23359v1 Announce Type: new Abstract: A single academic vacancy can draw hundreds of applications, and the first screening round consumes most of a committee's time. We describe a CV Priority Sorter deployed at a national platform for academic vacancies and integrated with its vacancy...
-
-### Chorus: Shared N-gram Embeddings with Layer-wise Adaptation
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2611.23386
-- Summary: arXiv:2611.23386v1 Announce Type: new Abstract: Language models can gain capacity at little computational cost from n-gram embedding tables: large tables of learned vectors for short sequences of consecutive tokens, which are looked up and added to the model's input or to its intermediate layers....
-
-### Tracking Representations in LLM Reasoning Traces for Iterated Games
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2611.23403
-- Summary: arXiv:2611.23403v1 Announce Type: new Abstract: Large language model (LLM) agents achieve state-of-the-art performance across domains through chain-of-thought (CoT) reasoning. Despite their ubiquitous use, little is understood about the relationship between the externalized trace and the model's...
 
