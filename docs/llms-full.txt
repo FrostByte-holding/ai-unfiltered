@@ -4,6 +4,39 @@
 > Updated every 4 hours. Links to original sources.
 
 
+## 2026-11-30
+
+### Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
+- Summary: A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out...
+
+### InternLM Posts Sage-Med-Preview Weights for a 35B Medical Multimodal Model
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model
+- Summary: The InternLM team posted Sage-Med-Preview weights and a paper for a 35 billion parameter medical model, with no license listed and no claim that it is ready for clinical care.
+
+### CNNC and CABR Release 3D Nuclear Plant Design Software Built on BIMBase
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/cnnc-cabr-3d-nuclear-plant-design-software-bimbase
+- Summary: CNNC and the China Academy of Building Research released 3D nuclear plant design software built on BIMBase, with engineering test figures that remain short of a full replacement.
+
+### Alibaba's Qwen Team Releases Qwen-Audio-Jev Code, Demos and Decision-Only Weights
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/qwen-audio-jev-decision-head-model-code-weights-release
+- Summary: Qwen-Audio-Jev code, demos and decision-only weights arrived on November 29 under an MIT license, with checkpoints hosted on the Hugging Face account goodwin71.
+
+### UBTECH Unveils Walker S3 Industrial Humanoid With 2,070 TOPS and Eight-Hour Runtime
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/ubtech-walker-s3-industrial-humanoid-2070-tops-eight-hour-runtime
+- Summary: UBTECH released Walker S3 on November 29, listing a 59.3 kilogram frame, 2,070 TOPS of onboard compute, and an eight-hour session with a 30-second battery swap.
+
+
 ## 2026-11-29
 
 ### The Sequence Radar #982: Last Week in AI: Apparently, Jensen Is a System Requirement
@@ -1214,6 +1247,18 @@
 - URL: https://status.snowflake.com/incidents/yhdf5phs87rv
 - Summary: Nov 24, 22:12 UTC Resolved - Current status: We've monitored the environment and confirmed that service has been restored. Delayed data in ACCOUNT_USAGE views has also caught up. If you experience additional issues or have questions, please open a support case via Snowflake Community or the Support...
 
+### Anatomy-Aware Pseudo-Labels and Homotopy-Annealed Hausdorff Supervision for Semi-Supervised Pancreas Segmentation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.33425
+- Summary: Confidence-gated co-training assumes that pseudo-label errors are uncertain and concentrated at organ boundaries. We argue that for pancreas CT, where the target organ is a single connected structure and detached fragments are anatomically implausible, the dominant failures arise at three levels:...
+
+### DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.33153
+- Summary: We present DiaCap, an audiovisual LLM for comprehensive dialogue captioning, which produces the transcript, timestamps, and a visual description of the speaker for every utterance in a video. Considering that utterance timing and audiovisual diarization are tightly coupled, DiaCap unifies the tasks...
+
 ### Exploratory Midtraining for Robot Policies
 - Source: HF Daily Papers
 - Category: open-source
@@ -1435,6 +1480,12 @@
 - URL: https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/
 - Summary: Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek.
 
+### Metamorphic Testing of Learned Spatial Surrogates for Transit Accessibility
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.32373
+- Summary: Transit-network design requires evaluating many candidates, but detailed accessibility calculations are too slow to repeat inside an optimization loop. We therefore train a neural surrogate to approximate them. Given a candidate bus network and fixed information about rail service and nearby...
+
 ### Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine
 - Source: Security Week
 - Category: security
@@ -1488,6 +1539,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html
 - Summary: A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed. The company disclosed...
+
+### Breaking the Binary-Lifting Barrier for DNA Minimizer Density: Exact Optimization of a Native 4-ary Order at (w, k) = (12, 5)
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.32159
+- Summary: Minimizer schemes sample at least one $k$-mer from every window of $w$ consecutive $k$-mers via a total order $π$ on $Σ^k$. For DNA ($σ= 4$), state-of-the-art lookup schemes such as GreedyMini and OptMini optimize a binary order ($2^k$ ranks) and lift it to $Σ^k$ by ranking one bit-plane primarily...
 
 ### CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution
 - Source: HF Daily Papers
@@ -1761,6 +1818,12 @@
 
 
 ## 2026-11-23
+
+### Noise-Level Adjacency in Diffusion Training
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2611.31605
+- Summary: Diffusion models train one network across all noise levels, although their training objective is pointwise in the noise level. If training on each pair of adjacent levels were an independent problem, separate networks with the same total parameter count would be expected to match one shared...
 
 ### Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers
 - Source: HF Daily Papers
@@ -2963,64 +3026,4 @@
 - Category: security
 - URL: https://www.securityweek.com/critical-apache-roller-axis-vulnerabilities-exploited-in-attacks/
 - Summary: Attackers are targeting Confluence Data Center through an Axis flaw and Apache is warning of attacks against Roller. The post Critical Apache Roller, Axis Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.
-
-### A human liver has been kept alive outside the body for a record seven weeks
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/
-- Summary: Researchers in Australia claim they’ve kept a human liver alive, on life support, outside the body for seven weeks, opening up speculative new possibilities in biomedical engineering. The feat, whose details are pending publication, was carried out in Sydney after a team led by surgeon and inventor...
-
-### The Governance Gap in Open-Weight AI and What to Do About It
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/the-governance-gap-in-open-weight-ai-and-what-to-do-about-it/
-- Summary: Lower costs, data privacy, and greater control are driving open-weight AI adoption, but many organizations are not addressing the risks that come with it. The post The Governance Gap in Open-Weight AI and What to Do About It appeared first on SecurityWeek.
-
-### Everything Is a Web Application, Including Your Firewall
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/11/everything-is-web-application-including.html
-- Summary: One of the early targets of PHP2Shell exploitation was the firewall. On October 28, Palo Alto Networks confirmed that attackers were exploiting the two PHP vulnerabilities, CVE-2026-109618 and CVE-2026-109619, against PAN-OS management interfaces exposed to the internet. Both flaws let anyone...
-
-### Power Setpoint Tracking for Large-Scale EV Charging: Transformer-Constrained Charging Policy Learning with Self-Tuning Constraint Prices
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2611.25965
-- Summary: In power setpoint tracking (PST), an operator follows a purchased charging profile without overloading shared transformers or undercharging vehicles. PST is cast as a constrained Markov decision process that minimizes tracking error subject to overload and mean user-satisfaction constraints....
-
-### The Sequence Opinion - Issue #975: The Architecture of Agentic Swarms
-- Source: The Sequence
-- Category: open-source
-- URL: https://thesequence.substack.com/p/the-sequence-opinion-issue-975-the
-- Summary: How to design systems that explore together and verify their work
-
-### What a billion-dollar deal says about the US battery market
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/
-- Summary: After a tough few years littered with some high-profile failures, there’s some positive news for next-generation batteries in the US. Sila just signed an agreement with Panasonic Energy, a global battery manufacturer, to supply silicon-carbon anode material, a possible key to smaller, lighter...
-
-### Splunk Patches Nearly 140 Flaws Across Three Core Products
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/splunk-patches-nearly-140-flaws-across-three-core-products/
-- Summary: The security updates resolve critical and high-severity issues leading to authentication bypass, remote code execution, and privilege escalation. The post Splunk Patches Nearly 140 Flaws Across Three Core Products appeared first on SecurityWeek.
-
-### F5 Patches Critical NGINX2Root Flaws as PoC Exploits Go Public
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/f5-patches-critical-nginx2root-flaws-as-poc-exploits-go-public/
-- Summary: The five NGINX2Root vulnerabilities could allow remote, unauthenticated attackers to execute arbitrary code. The post F5 Patches Critical NGINX2Root Flaws as PoC Exploits Go Public appeared first on SecurityWeek.
-
-### Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2
-- Source: Anthropic Status
-- Category: incidents
-- URL: https://status.claude.com/incidents/c1kmrkmv5f3d
-- Summary: Nov 19, 09:33 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 00:56 PT / 08:56 UTC to 01:11 PT / 09:11 UTC. Nov 19, 09:22 UTC Monitoring - A fix has been deployed for other Claude models and we are monitoring for...
-
-### Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html
-- Summary: N-able on Wednesday disclosed that unknown threat actors gained unauthorized access to one of the servers in the Mail Assure and Spam Experts Hosted Cloud, causing it to disable management interfaces and APIs. "We have taken steps to mitigate the threat and are continuing to harden our services to...
 
