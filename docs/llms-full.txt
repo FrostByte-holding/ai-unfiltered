@@ -4,6 +4,45 @@
 > Updated every 4 hours. Links to original sources.
 
 
+## 2026-12-17
+
+### 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics
+- Source: Latent Space
+- Category: open-source
+- URL: https://latent.space/p/dyno/
+- Summary: What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...
+
+### Doubao Work Opens Enterprise Custom Workbenches and Live In-Meeting AI Coworker at FORCE
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/doubao-work-enterprise-custom-workbenches-ai-coworker-live-meeting
+- Summary: At Volcano Engine's FORCE conference, Doubao Work opened custom enterprise workbenches, live in-meeting AI Coworker interaction, and a shared account and subscription with TRAE and Feishu.
+
+### ByteDance's TRAE Reveals Anonymous Model Kuka-T Is Volcano Ark's Coze-2.2-Turbo
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo
+- Summary: ByteDance's TRAE said the anonymous Kuka-T coding model that went live on December 3 is Coze-2.2-Turbo from Volcano Ark, tuned for coding and agent work and now listed on Volcano Ark.
+
+### CyboPal Lab Launches PauliBot Experimental Real-Time Desktop Assistant With Open-Source macOS Client
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/cybopal-lab-paulibot-real-time-desktop-assistant-macos
+- Summary: CyboPal Lab opened a free invite-only beta of PauliBot, an experimental real-time desktop assistant, and released a native macOS client and open protocol under Apache 2.0.
+
+### Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework
+- Summary: Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement.
+
+### Volcano Engine Unveils Managed Agents Full-Hosted Agent Service at FORCE Conference
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/volcano-engine-managed-agents-full-hosted-agent-service-force
+- Summary: Volcano Engine formally launched Managed Agents at its Shanghai FORCE conference, packaging agent infrastructure into a unified Agent API with a Doubao-tuned Agent Loop and flexible sandboxes.
+
+
 ## 2026-12-16
 
 ### Disruption with some GitHub services due to Docker outage
@@ -23,16 +62,46 @@
 - URL: https://www.cloudflarestatus.com/incidents/p99730j8ttvg
 - Summary: Dec 16, 19:45 UTCResolved - This incident has been resolved.Dec 16, 18:10 UTCMonitoring - Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.
 
+### New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+- Summary: A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS,...
+
+### Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+- Summary: A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server,...
+
 ### Magic Transit packet loss in São Paulo
 - Source: Cloudflare Status
 - Category: incidents
 - URL: https://www.cloudflarestatus.com/incidents/228mnyxy3xlo
 - Summary: Dec 16, 18:12 UTCResolved - This incident has been resolved.Dec 16, 16:51 UTCMonitoring - A fix has been implemented and we are monitoring the results.Dec 16, 16:20 UTCIdentified - Cloudflare has identified an issue affecting Magic Transit customers with Advanced TCP Protection enabled whose...
 
+### Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
+- Summary: Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself,...
+
+### Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+- Summary: Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not...
+
 ### Advancing frontier cyber defense with Gemini Titanium
 - Source: DeepMind Blog
 - Category: research
 - URL: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+
+### New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html
+- Summary: Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in...
 
 ### Recently Patched FortiWeb Vulnerability Comes Under Attack
 - Source: Security Week
@@ -69,6 +138,12 @@
 - Category: security
 - URL: https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
 - Summary: The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek.
+
+### Making data security an advantage in the AI era
+- Source: MIT Tech Review AI
+- Category: research
+- URL: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
+- Summary: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to...
 
 ### Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
 - Source: The Hacker News
@@ -111,17 +186,47 @@
 - URL: https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
 - Summary: GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20...
 
+### Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/
+- Summary: CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek.
+
+### Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/
+- Summary: The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek.
+
 ### Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
 - Source: The Hacker News
 - Category: security
 - URL: https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
 - Summary: Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS...
 
+### Introducing AI @ Work
+- Source: MIT Tech Review AI
+- Category: research
+- URL: https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/
+- Summary: For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is...
+
+### CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/
+- Summary: The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.
+
 ### R2 performance issues in Chicago, Illinois
 - Source: Cloudflare Status
 - Category: incidents
 - URL: https://www.cloudflarestatus.com/incidents/6owxhywx68cl
 - Summary: Dec 16, 09:29 UTCResolved - This incident is cancelled as there is no customer impact. Dec 16, 08:09 UTCInvestigating - Cloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly.
+
+### Critical VMware vCenter Flaw Exploited in AI-Assisted Attack
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
+- Summary: A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.
 
 ### New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data
 - Source: The Hacker News
@@ -335,6 +440,18 @@
 - URL: https://latent.space/p/harbor/
 - Summary: How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...
 
+### Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.25108
+- Summary: Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later...
+
+### IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.25016
+- Summary: Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models...
+
 ### Lyria 4: Evolving music generation into co-production
 - Source: DeepMind Blog
 - Category: research
@@ -503,6 +620,12 @@
 - URL: https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/
 - Summary: December 14, 2026 — What changes when you and the model can use the same Mac at the same time?
 
+### Understanding and Enhancing the Phase-Dependent Acceleration of SAM
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.23798
+- Summary: Sharpness-Aware Minimization (SAM) has achieved remarkable empirical success across machine learning applications, largely attributed to its bias toward flatter minima among the set of global minimizers. However, we show that $\ell_2$-regularization, routinely used alongside SAM, can make the...
+
 ### Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control
 - Source: HF Daily Papers
 - Category: open-source
@@ -599,6 +722,12 @@
 - URL: https://arxiv.org/abs/2612.19103
 - Summary: arXiv:2612.19103v1 Announce Type: new Abstract: TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic...
 
+### StrWAEs to Invariant Representations
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.23671
+- Summary: Autoencoders have become an indispensable tool for generative modeling and representation learning in high dimensions. Imposing structural constraints such as conditional independence in order to capture invariance of latent variables to nuisance information has been attempted through adding ad hoc...
+
 ### Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction
 - Source: HF Daily Papers
 - Category: open-source
@@ -634,6 +763,12 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/hygon-dcu-4g-ai-accelerator-supernode-sampling
 - Summary: Hygon launched its next-generation DCU-4G AI accelerator and a supernode system design, and has begun providing engineering samples to key customers and ecosystem partners.
+
+### Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.23561
+- Summary: Human-scene interaction (HSI) synthesis aims to generate natural human motion that accomplishes intended actions while respecting scene geometry. However, motions that resemble reference trajectories may still miss target surfaces, intersect surrounding objects, or accumulate errors during...
 
 ### Elevated error rates across ChatGPT, Codex
 - Source: OpenAI Status
@@ -2871,136 +3006,4 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.11421
 - Summary: In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to shorten step time. Disconnected workload, framework, and hardware measurements further hide whether...
-
-### ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
-- Summary: How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying...
-
-### Projected Stochastic Gradient Langevin Dynamics for Constrained Sampling on Non-convex Domains
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.11298
-- Summary: We study theoretical convergence guarantees for projected stochastic gradient Langevin dynamics (P-SGLD) for constrained sampling from target distributions on bounded, connected smooth domains, allowing both the constraint domain and the potential function to be non-convex. We establish exponential...
-
-### Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.11233
-- Summary: Although AI-based tools are already available -and quite effective- to assist neuroradiologists in aneurysm detection, predicting aneurysm formation, growth, and potential rupture remains a major challenge. Computational fluid dynamics (CFD) provides valuable insights into the hemodynamic...
-
-### Method Security Hits $1.4 Billion Valuation With $140 Million Series B
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/
-- Summary: The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek.
-
-### Code Currents: Visualizing Drift in How a Codebase Is Produced
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.11109
-- Summary: Code-generating agents now build whole repositories faster than their changes can be read one by one, and the author on a commit no longer says what produced the code. Code Currents draws that process as a disc. Each file is an orbit and each commit a bead. Fixed scales let the disc show drift as a...
-
-### The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
-- Summary: Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts...
-
-### DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/
-- Summary: Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.
-
-### The Download: OpenAI’s chief scientist has an AI slowdown plan
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
-- Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he...
-
-### TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
-- Summary: TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity....
-
-### US Power Giant NRG Reveals Customer Data Theft
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/
-- Summary: The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.
-
-### Mixpanel Resets Credentials in Response to Cyberattack
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/
-- Summary: Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.
-
-### Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
-- Summary: Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. "Poland was ruled for...
-
-### Structure-from-Motion by Looping a Feedforward Transformer
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.10865
-- Summary: Feedforward 3D reconstruction models predict cameras and geometry in a single pass: unlike classical Structure-from-Motion, they cannot refine their estimates, and their accuracy drops on more difficult problems. We trace this degradation to their fixed depth: in a controlled study, trained...
-
-### OpenAI’s chief scientist: “We must establish a stopping point”
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
-- Summary: Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to...
-
-### Folio: Retractable Nogoods and Shared Lemmas for Multi-Branch LLM Reasoning
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.10848
-- Summary: Multi-branch test-time search can turn a verified contradiction into a nogood, a set of claims that cannot hold together, and prune every branch that repeats it. Such pruning is permanent even when a fallible verifier produced the nogood, it learns only from failures, and matching every nogood...
-
-### CISA Adds Exploited Azure API Management Vulnerability to KEV
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
-- Summary: Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.
-
-### Critical PingIDM Vulnerabilities Exploited in Attacks
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/
-- Summary: The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.
-
-### Production-Scale Explainable AI: An Empirical Study of Cost, Stability, and Explanation Policies
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.10772
-- Summary: As machine-learning predictions enter operational workflows, explanations must meet constraints on latency, computational cost, and reliability. However, explainers are often compared mainly by explanation quality, leaving practitioners uncertain about the trade-offs of serving them. In this paper,...
-
-### OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/
-- Summary: Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.
-
-### Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
-- Summary: Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri...
-
-### Elevated errors for multiple models
-- Source: Anthropic Status
-- Category: incidents
-- URL: https://status.claude.com/incidents/ghh37vs48662
-- Summary: Dec 7, 08:21 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:16 PT on December 6 / 07:16 UTC on December 7 to 00:09 PT / 08:09 UTC on December 7. Dec 7, 08:03 UTC Identified - We have identified the cause of...
-
-### Microsoft Warns of Exploited Exchange Zero-Day
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/
-- Summary: The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.
 
