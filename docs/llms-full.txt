@@ -6,6 +6,36 @@
 
 ## 2026-12-18
 
+### Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)
+- Source: OpenAI Status
+- Category: incidents
+- URL: https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9
+- Summary: Status: InvestigatingWe’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.Affected components Conversations (Degraded performance)
+
+### Issues with Codex reviews, ChatGPT Automations, and API webhooks
+- Source: OpenAI Status
+- Category: incidents
+- URL: https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD
+- Summary: Status: InvestigatingWe’re continuing to investigate issues affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Calls to Dots may fail to connect, and incoming email to Dots and some notifications may be...
+
+### The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology
+- Source: Latent Space
+- Category: open-source
+- URL: https://latent.space/p/databricks-unity-ontology/
+- Summary: Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.
+
+### Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2
+- Source: Anthropic Status
+- Category: incidents
+- URL: https://status.claude.com/incidents/2bh29nlrjdcv
+- Summary: Dec 18, 15:59 UTC Resolved - The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC. Dec 18, 15:32 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for...
+
+### Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes
+- Source: Latent Space
+- Category: open-source
+- URL: https://latent.space/p/atlassian/
+- Summary: Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...
+
 ### Fake Job Interview Led to 1Password Data Breach
 - Source: Security Week
 - Category: security
@@ -376,6 +406,12 @@
 - URL: https://latent.space/p/langchain-agents/
 - Summary: Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...
 
+### Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.28717
+- Summary: Long-horizon capabilities are essential for LLM agents to solve complex tasks that require iterative tool use and multi-step interaction. Reinforcement learning, the predominant training paradigm for such agents, typically provides no intermediate rewards and reveals success only through a terminal...
+
 ### The Download: AI’s year in 10 charts and China’s grip on rare earths
 - Source: MIT Tech Review AI
 - Category: research
@@ -430,6 +466,12 @@
 - URL: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
 - Summary: Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek.
 
+### A Benchmark for Compact Aerial Face Recognition Across Acquisition Days
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.28378
+- Summary: We investigate how well compact models recognize faces recorded from unmanned aerial vehicles on different days. We introduce a benchmark with fixed training, calibration, and test sets on P-DESTRE and evaluate the transfer of verification thresholds to DroneFace. We compare ZACH-ViT and its...
+
 ### Code Execution Flaw in Cisco Firewalls Exploited in Attacks
 - Source: Security Week
 - Category: security
@@ -483,6 +525,12 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/tencent-hunyuan-hy-image-3-5-agentic-image-generation
 - Summary: Tencent Hunyuan launched the official Hy Image3.5 image model with transparent cutouts, group generation and visual referring, plus WorkBuddy integration and a 0.20 yuan 2K API price.
+
+### Do Wide Neural Networks Prefer the Same Training Data?
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.28017
+- Summary: We study how neural-network width affects which training datasets perform better. Our main experiments compare equal-size, class-matched random subsets of Fashion-MNIST, Covertype, and CIFAR-10 drawn from a common training pool for each task. Across dense, convolutional, and transformer...
 
 ### Provenance Verification for Vision-Language Models Robust to Downstream Adaptation
 - Source: HF Daily Papers
@@ -723,6 +771,18 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/volcano-engine-managed-agents-full-hosted-agent-service-force
 - Summary: Volcano Engine formally launched Managed Agents at its Shanghai FORCE conference, packaging agent infrastructure into a unified Agent API with a Doubao-tuned Agent Loop and flexible sandboxes.
+
+### Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.27728
+- Summary: Evaluating free-form answers requires accepting changes in phrasing while detecting changes in meaning. We introduce OffByOne-Act, a diagnostic benchmark built from EPIC-KITCHENS-100, GTEA Gaze, GTEA Gaze+ and Charades that tests correct paraphrases against closely related errors. Our central idea...
+
+### Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.27721
+- Summary: Pattern-reconfigurable MIMO (PR-MIMO) arrays switch modes between sounding and data, making single-packet recovery of unsounded (blind) modes vital to avoid $M$-fold pilot overhead. We prove a converse law: transmit-port equivariance ($G_1 \subset \cdots \subset K$) strictly elevates finite-SNR...
 
 ### Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness
 - Source: Hugging Face Blog
@@ -2943,62 +3003,4 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/kunlun-skywork-skyaudio-audio-understanding-generation-editing
 - Summary: Kunlun Tech’s Skywork AI released SkyAudio, combining audio understanding, generation, and editing. The GitHub repo has eval code and the SkyAudio-EditBench benchmark; access is via hosted API.
-
-### SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.15740
-- Summary: Autoregressive video generation relies on a growing key-value (KV) cache to retain information from previous frames, which raises a memory challenge as video length increases. However, retaining the full KV cache at high precision becomes impractical under limited GPU memory. Discarding past states...
-
-### Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.15729
-- Summary: A dialogue judge can identify a factual error yet miss what the user reported about the answer. We tested whether judges follow explicit rules for four observable outcomes in scripted dialogues about Earth's seasons and IPv6 address length. On the evaluation wording of a 2,304-response pilot,...
-
-### What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
-
-### Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
-- Summary: Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian...
-
-### Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.15329
-- Summary: Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose...
-
-### Agents That Wake Up: How CUGA Listens, Acts and Reports Back
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
-
-### A landmark report forecast AI doom by 2030. We checked if it’s on track
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
-- Summary: In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher...
-
-### 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
-- Summary: A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and...
-
-### New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
-- Summary: Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has...
-
-### Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/
-- Summary: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek.
 
