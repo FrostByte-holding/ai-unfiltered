@@ -6,6 +6,30 @@
 
 ## 2026-12-19
 
+### Network Performance Issues in São Paulo, Brazil
+- Source: Cloudflare Status
+- Category: incidents
+- URL: https://www.cloudflarestatus.com/incidents/1se6byabmz0c
+- Summary: Dec 19, 19:35 UTCInvestigating - Cloudflare is investigating an issue affecting network performance in São Paulo, Brazil (GRU). We are working to resolve this issue.
+
+### Some users unable to sign in with Apple on the Claude iOS app
+- Source: Anthropic Status
+- Category: incidents
+- URL: https://status.claude.com/incidents/km1ylh66ddcx
+- Summary: Dec 19, 17:55 UTC Investigating - We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.
+
+### PagerDuty Alert Delivery Delays
+- Source: Cloudflare Status
+- Category: incidents
+- URL: https://www.cloudflarestatus.com/incidents/t5adk43k0vij
+- Summary: Dec 19, 15:48 UTCResolved - This incident has been resolved.Dec 19, 14:46 UTCInvestigating - Cloudflare is investigating delays in PagerDuty alert delivery. Some alerts may arrive up to 30 minutes later than expected. Other alert delivery methods are not affected. Cloudflare is working to restore...
+
+### Anthropic’s guardrails against open science will rapidly increase AI risk
+- Source: Interconnects
+- Category: open-source
+- URL: https://www.interconnects.ai/p/anthropics-guardrails-against-open
+- Summary: Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own.
+
 ### Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
 - Source: Security Week
 - Category: security
@@ -601,6 +625,12 @@
 - URL: https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5
 - Summary: Dec 17, 17:15 UTCInvestigating - Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times. Additionally, some R2 requests may fail with a...
 
+### Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.29045
+- Summary: Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the...
+
 ### Incident with GitHub Services
 - Source: GitHub Status
 - Category: incidents
@@ -655,6 +685,12 @@
 - URL: https://tldr.takara.ai/p/2612.28717
 - Summary: Long-horizon capabilities are essential for LLM agents to solve complex tasks that require iterative tool use and multi-step interaction. Reinforcement learning, the predominant training paradigm for such agents, typically provides no intermediate rewards and reveals success only through a terminal...
 
+### Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+- Summary: A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru,...
+
 ### EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation
 - Source: HF Daily Papers
 - Category: open-source
@@ -702,6 +738,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html
 - Summary: Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's...
+
+### The Sequence Opinion - Issue #995: How Much Data Is in Two Words?
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-opinion-issue-995-how
+- Summary: The cheaper synthetic data gets, the more I&#8217;d pay for certain kinds of human data.
 
 ### Why is the world so worried about China’s control of rare earths?
 - Source: MIT Tech Review AI
@@ -762,6 +804,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html
 - Summary: Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with...
+
+### Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
+- Summary: Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The...
 
 ### Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task
 - Source: HF Daily Papers
@@ -1229,6 +1277,12 @@
 - Category: open-source
 - URL: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 
+### The Sequence Learning Loop - Issue #994: Last Week in AI: Where Should the Next GPU-Second Go?
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-learning-loop-issue-832
+- Summary: OpenAI gives AI more time to think, Meta makes intelligence cheaper to distribute, and NVIDIA rethinks how models learn.
+
 ### Supporting the UK through the migration to post-quantum cryptography
 - Source: NCSC UK
 - Category: security
@@ -1312,6 +1366,12 @@
 - Category: security
 - URL: https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
 - Summary: A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.
+
+### Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.26101
+- Summary: Topological priors for myocardium segmentation assume that every short-axis slice shows one ring (Betti numbers $β_0=1$, $β_1=1$), yet published evaluations use only mid-ventricular slices or specify the topology of each slice by hand. We evaluate it on the full ACDC short-axis stack. Expert masks...
 
 ### SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design
 - Source: HF Daily Papers
@@ -1474,6 +1534,12 @@
 - Category: security
 - URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
 - Summary: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that...
+
+### Emergent Effective Physics Inside Frozen Neural World Models
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.25794
+- Summary: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering...
 
 ### National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research
 - Source: Pandaily
@@ -1693,6 +1759,12 @@
 - Category: open-source
 - URL: https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads
 - Summary: + a constant acceleration in local model adoption across 2026.
+
+### The Sequence Knowledge - Issue #993: Decision Models: Inside Jev and the System One Thesis
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-knowledge-issue-993
+- Summary: Why a narrow output contract can change the architecture of intelligent software
 
 ### Gemini Decision 2: A frontier decision model
 - Source: DeepMind Blog
@@ -1951,11 +2023,23 @@
 - URL: https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
 - Summary: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in...
 
+### DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.22714
+- Summary: Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention...
+
 ### Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
 - Source: The Hacker News
 - Category: security
 - URL: https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
 - Summary: Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been...
+
+### Evaluating Recursive Self-Improvement for Agent Token Efficiency
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.22689
+- Summary: Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent...
 
 ### Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
 - Source: The Hacker News
@@ -2052,6 +2136,12 @@
 - Category: security
 - URL: https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/
 - Summary: Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek.
+
+### ChinAI #385: The Rigorous Case Against Chip Export Controls
+- Source: ChinAI Newsletter
+- Category: chinese-ai
+- URL: https://chinai.substack.com/p/chinai-385-the-rigorous-case-against
+- Summary: Greetings from a world where&#8230;
 
 ### Doctors are getting paid $500 an hour to create AI clones of themselves
 - Source: MIT Tech Review AI
@@ -2325,6 +2415,12 @@
 - Category: incidents
 - URL: https://www.githubstatus.com/incidents/3frb6d8ttxj6
 - Summary: Dec 13, 21:00 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 13, 19:47 UTC Update - We have performed a system failover which has mitigated the...
+
+### The Sequence Radar: The Robots Are Working Late. The Bulldozers Are Parked.
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-radar-the-robots-are
+- Summary: OpenAI gave Astra more time. Meta made retries cheaper. In West Virginia, the clock is running on a $44.6 billion deal.
 
 ### Shanghai Innovation Institute Open-Sources ETA0-27B Embodied Agent Model for Robot Control
 - Source: Pandaily
@@ -2613,6 +2709,12 @@
 - Category: security
 - URL: https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
 - Summary: Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek.
+
+### The Sequence Robotics - Issue #986: Who Taught Astra to Use Its Hands?
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-robotics-issue-986-who
+- Summary: A Rubik&#8217;s Cube, a stubborn bottle cap and the economics of paying a robot to automate its own job.
 
 ### GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
 - Source: The Hacker News
@@ -2907,104 +3009,4 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
 - Summary: How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are...
-
-### Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
-- Summary: Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker...
-
-### Disruption with some GitHub services
-- Source: GitHub Status
-- Category: incidents
-- URL: https://www.githubstatus.com/incidents/07jlls0lbzmr
-- Summary: Dec 10, 17:32 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 10, 17:31 UTC Update - A database failover resolved the issue, the issue is resolved....
-
-### Accurate, robust transcription for real-world audio
-- Source: DeepMind Blog
-- Category: research
-- URL: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
-
-### Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
-- Summary: Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for...
-
-### Incident with Multiple GitHub Services
-- Source: GitHub Status
-- Category: incidents
-- URL: https://www.githubstatus.com/incidents/b88q5hs9vljn
-- Summary: Dec 10, 16:00 UTC Resolved - Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available.
-
-### Reliability Must Be A Protocol-Level Requirement of the Agentic Web
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.16953
-- Summary: Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent...
-
-### Exploitation of NemesIIS .NET Framework Flaw Surges
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/
-- Summary: More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek.
-
-### Training the next Olmo with Google Cloud TPUs
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/allenai/google-cloud-neurips
-
-### From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.16865
-- Summary: Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of queries over the data space. These workloads often contain queries that share procedures, depend on domain knowledge specific to the data space, and are affected by changes in it....
-
-### Resilient One-Class SVM and kNN Under Data Drift
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.16847
-- Summary: One-class classification tools can achieve anomaly detection or outlier detection that only depends on statistical knowledge of legitimate data, but not on statistical knowledge of anomalies. Support vector machines (SVMs) and $k$ nearest neighbours (kNN) are lightweight machine learning techniques...
-
-### Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/
-- Summary: The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek.
-
-### Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
-- Summary: A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues...
-
-### Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double
-- Source: Latent Space
-- Category: open-source
-- URL: https://latent.space/p/decision-models-security/
-- Summary: We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.
-
-### AlphaFold Kinome: Mapping the internal wiring of the cell
-- Source: DeepMind Blog
-- Category: research
-- URL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
-- Summary: AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
-
-### Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.16769
-- Summary: Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is condition-specific: older acute myocardial...
-
-### Nestle Confirms Hackers Accessed Employee and Consumer Data
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/
-- Summary: The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek.
-
-### The Download: An AI doomsday forecast and the end of gas stations
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
-- Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential...
 
