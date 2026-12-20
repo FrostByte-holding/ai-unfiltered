@@ -4,6 +4,39 @@
 > Updated every 4 hours. Links to original sources.
 
 
+## 2026-12-20
+
+### Elevated errors and latency across several APIs
+- Source: OpenAI Status
+- Category: incidents
+- URL: https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ
+- Summary: Status: ResolvedAll affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.Affected components Chat Completions (Operational) Realtime (Operational) Moderations (Operational) Live (Operational)
+
+### Hutchison Telecom Hong Kong Partners With Xiaomi to Offer Three MiMo-V2.6 Models to Enterprises
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/hutchison-telecom-hong-kong-xiaomi-mimo-v2-6-enterprise-ai
+- Summary: Hutchison Telecommunications Hong Kong partnered with Xiaomi to offer three Xiaomi MiMo-V2.6 models to 3Business enterprise customers for customer service and document work.
+
+### Xiaomi, Dynax Semiconductor and HKUST Present Low-Voltage GaN U6G Power Amplifier at IEDM 2026
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/xiaomi-dynax-hkust-low-voltage-gan-u6g-power-amplifier-iedm
+- Summary: Xiaomi's phone RF team, Dynax Semiconductor and HKUST presented a low-voltage GaN power amplifier covering 6.2 to 7.5 GHz at IEDM 2026, with 57% efficiency.
+
+### EngineAI Releases Awaken-HI Simulation Post-Training Weights and 970,000-Frame Teleoperation Dataset
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset
+- Summary: EngineAI released simulation post-training weights for its Awaken-HI humanoid model and the Awaken-Human-Sim dataset of 1,795 teleoperated episodes across 18 tasks.
+
+### CXMT Backs Semight's Wuhan Memory Test Equipment Project as Domestic DRAM Testing Push Grows
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/cxmt-backs-semight-wuhan-memory-test-equipment-project
+- Summary: CXMT is extending into domestic memory test equipment through Semight's RMB 385 million Wuhan R&amp;D and industrialization project, with its investment arm taking a 16.67% stake.
+
+
 ## 2026-12-19
 
 ### Network Performance Issues in São Paulo, Brazil
@@ -780,6 +813,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.28329
 - Summary: Hybrid CPU--GPU inference serves a Mixture-of-Experts (MoE) model too large for GPU memory by computing some experts on the host CPU. With tensor parallelism, one GPU adds the CPU experts' output to its partial before the all-reduce of the partials, so the all-reduce waits for the CPU, the slowest...
+
+### Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.28298
+- Summary: Foundation models (FMs) are trained to learn generalizable features that can be adapted to downstream tasks with limited labeled data. However, their features may encode cohort-specific information that could bias downstream classifiers toward the cohort used for adaptation. We investigated whether...
 
 ### These 10 charts show what changed in AI in 2026
 - Source: MIT Tech Review AI
@@ -1772,6 +1811,12 @@
 - URL: https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/
 - Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka...
 
+### Spectral and Directional Approximation in Sparse Variational Gaussian Processes
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.24419
+- Summary: How many inducing variables does it take to approximate a Gaussian process posterior once the data are known? Under Gaussian noise, a single inducing subspace must capture a spectrum and approximate a vector. Let $L$ be the spectral mass missed by this subspace when each eigenvalue $λ$ of the...
+
 ### SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization
 - Source: HF Daily Papers
 - Category: open-source
@@ -1807,6 +1852,12 @@
 - Category: open-source
 - URL: https://thesequence.substack.com/p/the-sequence-knowledge-issue-993
 - Summary: Why a narrow output contract can change the architecture of intelligent software
+
+### On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.24153
+- Summary: We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with...
 
 ### Gemini Decision 2: A frontier decision model
 - Source: DeepMind Blog
@@ -2065,6 +2116,12 @@
 - URL: https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
 - Summary: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in...
 
+### Operator Language Model: a world model of PDEs with the precision of numerical solvers
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.22806
+- Summary: Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a...
+
 ### DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving
 - Source: HF Daily Papers
 - Category: open-source
@@ -2076,6 +2133,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
 - Summary: Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been...
+
+### FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.22691
+- Summary: 2D Gaussians offer an explicit image representation that is fast to render, but existing methods still need seconds of iterative optimization per image to reach high quality. To address this limitation, we propose FoldGI, which reaches high quality in less than one second by folding the iterative...
 
 ### Evaluating Recursive Self-Improvement for Agent Token Efficiency
 - Source: HF Daily Papers
@@ -2949,62 +3012,4 @@
 - Category: research
 - URL: https://arxiv.org/abs/2612.15511
 - Summary: arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical...
-
-### ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.15514
-- Summary: arXiv:2612.15514v1 Announce Type: new Abstract: During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs. Current systems use such information through aggregation...
-
-### Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.15517
-- Summary: arXiv:2612.15517v1 Announce Type: new Abstract: Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction and independent validation, and a private set that leaks...
-
-### DJI Agriculture Launches T120 Flagship Drone, Smart Supply Station and SV Smart Irrigation System
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/dji-agriculture-t120-smart-supply-station-sv-smart-irrigation
-- Summary: DJI Agriculture launched its flagship T120 agricultural drone plus its first non-drone products, a Smart Supply Station and the SV Smart Irrigation System.
-
-### NetEase Youdao Announces LobsterAI 3.0 on DeepSeek Harness, With Mobile App and 64% Faster Runs
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/netease-youdao-lobsterai-3-deepseek-harness-mobile-app
-- Summary: NetEase Youdao announced LobsterAI 3.0, whose core engine moved from OpenClaw to DeepSeek Harness, with 64% faster runs and a mobile app; the engine switch first shipped on GitHub in late November.
-
-### BAQIS-Led Team Builds Fully Connected Quantum Network on Beijing Fiber, With 564.9 kbit/s Key Rate
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/baqis-fully-connected-quantum-communication-network-beijing-fiber
-- Summary: A BAQIS-led team built a fully connected quantum network on Beijing field fiber, reaching a 564.9 kbit/s combined key rate and links beyond 442 km; published in Nature Photonics.
-
-### X-Humanoid's TG-WGI-RSI Tops Robot Foundation Model Track on NVIDIA RoboLab Leaderboard
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/x-humanoid-tg-wgi-rsi-nvidia-robolab-robot-foundation-model-track
-- Summary: X-Humanoid's TG-WGI-RSI leads the robot foundation model track on NVIDIA's RoboLab leaderboard with a 61.0% task success rate, ahead of FLUX-mimic-x at 54.6% and Lakeside at 51.0%.
-
-### Qwen Introduces Qwen-SVG, Unifying Image, Video, Text and Audio Generation Through Pure Code
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/qwen-svg-pure-code-unified-image-video-text-audio-generation
-- Summary: Qwen introduced Qwen-SVG, which generates images, video, text and audio as pure code in one SVG file; the release includes a technical report but no model weights.
-
-### Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode
-- Source: Anthropic Status
-- Category: incidents
-- URL: https://status.claude.com/incidents/ny2cxjf1b0hr
-- Summary: Dec 11, 01:17 UTC Resolved - The issue affecting Claude Mythos 5.2 and Claude Fable 5.2 has been resolved. Impact occurred from December 10 4:26pm PT / December 11 00:26 UTC to December 10 4:48pm PT / December 11 00:48 UTC. Dec 11, 00:52 UTC Monitoring - A fix has been deployed for Claude Mythos...
-
-### Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/training-swarms-part-2
-
-### Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/hf-s3ream
 
