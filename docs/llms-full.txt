@@ -6,6 +6,18 @@
 
 ## 2026-12-20
 
+### The Sequence Radar - Issue 996: The Week AI Stopped Waiting for Us
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-radar-the-week-ai-stopped
+- Summary: OpenAI, Google and Thinking Machines usher in a new generation of intelligence that listens, reasons and acts simultaneously.
+
+### Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/
+- Summary: CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.
+
 ### Elevated errors and latency across several APIs
 - Source: OpenAI Status
 - Category: incidents
@@ -736,6 +748,12 @@
 - URL: https://tldr.takara.ai/p/2612.28670
 - Summary: Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independent evaluators rarely have access to model internals or training corpora. Generated reports alone are difficult to interpret because radiology templates, prompt sensitivity, and...
 
+### Safe to Switch: Target-Covered Off-Policy Evaluation via Policy Replacement
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.28655
+- Summary: Offline reinforcement learning enables policy learning from existing data when further interaction is costly or unsafe. However, target occupancy coverage and linear realizability of the target's action values alone do not guarantee sample-efficient off-policy evaluation. We show that target...
+
 ### The Download: AI’s year in 10 charts and China’s grip on rare earths
 - Source: MIT Tech Review AI
 - Category: research
@@ -1227,6 +1245,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.27170
 - Summary: Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can...
+
+### CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.27114
+- Summary: Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule...
 
 ### Magic Transit packet loss in São Paulo
 - Source: Cloudflare Status
@@ -1870,6 +1894,18 @@
 - URL: https://tldr.takara.ai/p/2612.24001
 - Summary: Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding...
 
+### Bootstrap Localized Conformal Prediction: Decoupling Response Noise from Sample-Induced Uncertainty
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.23997
+- Summary: Does accurately estimating training variation suffice to allocate local width in conformal regression? We study this question using Bootstrap Localized Conformal Prediction (BLCP), which combines a global offset with a calibrated multiple of bootstrap prediction median absolute deviation (MAD). We...
+
+### A Geometric and Vertical Assessment of GlobalBuildingAtlas (GBA) Against 3D-BAG in the Netherlands
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.23994
+- Summary: The growing availability of large-scale 3D building datasets creates new opportunities for urban analysis and geospatial applications. However, differences in data sources, geometric representations, acquisition times, and height estimation methods make cross-dataset comparisons challenging. This...
+
 ### AI taught robots to think. Now they need to learn to move.
 - Source: MIT Tech Review AI
 - Category: research
@@ -2092,6 +2128,12 @@
 - Category: incidents
 - URL: https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H
 - Summary: Status: ResolvedCustomers using GPT-5.4 Scale Tier with US data residency experienced elevated rates of HTTP 503 (Service Unavailable) errors on API requests. Service has been restored, and the issue is resolved. Apologies for the disruption.Affected components Images (Operational) Batch...
+
+### uTECH-Link: Transferable Road-Link Speed Estimation Across Cities Using Spatial Neighborhood and Temporal Information
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.23367
+- Summary: Estimating network-wide traffic speed profiles in cities with limited or unavailable traffic measurements remains a challenge for transportation modeling and planning. However, the geographic transferability of map-based speed estimators remains insufficiently understood. This paper presents...
 
 ### Programmatic Inference: Compiling Requests into Self-Verifying Programs
 - Source: Hugging Face Blog
@@ -2970,46 +3012,4 @@
 - Category: research
 - URL: https://arxiv.org/abs/2612.15603
 - Summary: arXiv:2612.15603v1 Announce Type: new Abstract: Empirical auditing of differential privacy guarantees is commonly carried out by reducing a mechanism's output to a one-dimensional score and sweeping a threshold to infer whether a sample was used in training. Such a sweep is able to recover the full...
-
-### SafeDecontam: Risk-Controlled Benchmark Decontamination
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.15610
-- Summary: arXiv:2612.15610v1 Announce Type: new Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate related material. SafeDecontam is a source-level deletion rule applied after an upstream retriever...
-
-### Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.15628
-- Summary: arXiv:2612.15628v1 Announce Type: new Abstract: Reading a model's chain-of-thought (CoT) is a promising way to oversee a model's behavior, but the evidence for it comes almost entirely from English. We asked whether CoT oversight still works when a user writes in a low-resource language like in...
-
-### When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.15632
-- Summary: arXiv:2612.15632v1 Announce Type: new Abstract: Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\le 2$-hop) supervision...
-
-### Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.15723
-- Summary: arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then...
-
-### Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.15506
-- Summary: arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan...
-
-### A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.15508
-- Summary: arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so "check the list" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry...
-
-### ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.15511
-- Summary: arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical...
 
