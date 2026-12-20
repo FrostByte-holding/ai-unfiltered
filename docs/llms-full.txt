@@ -1126,6 +1126,12 @@
 - URL: https://arxiv.org/abs/2612.25673
 - Summary: arXiv:2612.25673v1 Announce Type: new Abstract: Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: "my mom is a nurse", said by two people, is two facts about two women. We ask whether...
 
+### SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.27897
+- Summary: Mechanistic models of physiology can serve as virtual patients for learning treatment policies, but model-free reinforcement learning may require tens of millions of simulated steps. We examined whether fitting a neural world model to simulator transitions could reduce this computational cost,...
+
 ### DreamTeam4D: Collaborative Motion Understanding via Forecasting
 - Source: HF Daily Papers
 - Category: open-source
@@ -1293,6 +1299,12 @@
 - Category: research
 - URL: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 
+### PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.26844
+- Summary: We question whether there exist any conflicts when learning multi-reference subject-driven image generation and content-preserving style transfer given content reference and style reference within a unified model. The conclusion is no, and our PromptRoute's solution is simple: we attach "Compose...
+
 ### New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
 - Source: The Hacker News
 - Category: security
@@ -1375,6 +1387,12 @@
 - Source: Hugging Face Blog
 - Category: open-source
 - URL: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
+
+### Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.26460
+- Summary: Diffusion- and flow-based generative models for time series operate on the raw sequence, requiring expensive sequence architectures and a fully observed, regular grid. We propose Legendre Flow Matching (LFM), which models the distribution of time-series windows in the coefficient space of a...
 
 ### The Sequence Learning Loop - Issue #994: Last Week in AI: Where Should the Next GPU-Second Go?
 - Source: The Sequence
@@ -1895,6 +1913,12 @@
 - URL: https://thesequence.substack.com/p/the-sequence-knowledge-issue-993
 - Summary: Why a narrow output contract can change the architecture of intelligent software
 
+### More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.24280
+- Summary: When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the...
+
 ### On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models
 - Source: HF Daily Papers
 - Category: open-source
@@ -2235,6 +2259,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.22587
 - Summary: Random-token replacement and masking are input-corruption augmentations for pretraining autoregressive language models. Each lowers validation loss when the training data is heavily repeated. We show that replacement, unlike masking, shifts the grammatical errors of the model toward frequent words....
+
+### UTRMAR: Bridging Continuous Guidance and Local Control for 5'UTR Design
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.22580
+- Summary: De novo 5'UTR design aims to optimize properties such as mean ribosome load (MRL) and translation efficiency (TE) while preserving the naturalness of biological sequences. Existing generative approaches, however, face limitations in controllable sequence design. Conventional autoregressive models...
 
 ### ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More
 - Source: The Hacker News
@@ -2982,34 +3012,4 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html
 - Summary: The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to...
-
-### Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html
-- Summary: Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. "As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by...
-
-### Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html
-- Summary: Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes...
-
-### Elevated errors with Codex and ChatGPT conversations
-- Source: OpenAI Status
-- Category: incidents
-- URL: https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH
-- Summary: Status: ResolvedAll affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.
-
-### Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
-- Summary: Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path...
-
-### Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.15599
-- Summary: arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even...
 
