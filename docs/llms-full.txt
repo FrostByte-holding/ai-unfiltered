@@ -4,6 +4,39 @@
 > Updated every 4 hours. Links to original sources.
 
 
+## 2026-12-21
+
+### ByteDance Opens Seedance 2.6 API, Drops 480p and Draft Mode as 2.6 Flash Pricing Falls Nearly 40%
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/bytedance-seedance-2-6-api-launch-flash-pricing-cut
+- Summary: ByteDance's Volcano Engine has opened the Seedance 2.6 API without 480p or draft mode. Seedance 2.6 Flash, whose API is still pending, is listed at RMB 0.60 per second for 720p.
+
+### UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework
+- Summary: UBTECH introduced Thinker-RSI, a self-improving framework for humanoid robots that uses world-model prediction and multimodal memory. Walker C1 pick-and-place success rose from 6% to 44%.
+
+### Chery Fulwin T9L to Be First Mass-Production SUV With Horizon Starry 6P and KKClaw Agent OS
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/chery-fulwin-t9l-horizon-starry-6p-kkclaw-whole-vehicle-agent-os
+- Summary: Horizon Robotics and Chery said the all-new Fulwin T9L will be the first mass-production model with the Starry 6P cockpit-driving fusion chip and the KKClaw whole-vehicle agent OS.
+
+### TSMC China President Roger Luo Pledges Automotive Chip Capacity Support, N3A Cooperation in 2027
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/tsmc-china-roger-luo-automotive-chip-capacity-n3a-cooperation-2027
+- Summary: TSMC China President Roger Luo said TSMC will keep supplying automotive-grade processes and capacity to Chinese automakers and chip designers, with N3A cooperation starting in 2027.
+
+### EvoPhys AI and Moore Threads Detail Physical Intelligence Compute Stack on MTT S5000
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/evophys-ai-moore-threads-physical-intelligence-compute-stack-mtt-s5000
+- Summary: EvoPhys AI and Moore Threads detailed a compute stack for the MTT S5000 covering operators, training, communication, inference and simulation, with up to 10x measured speedups.
+
+
 ## 2026-12-20
 
 ### The Sequence Radar - Issue 996: The Week AI Stopped Waiting for Us
@@ -801,6 +834,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html
 - Summary: Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's...
+
+### Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.28430
+- Summary: When a discrete action space is too large to enumerate within the query budget, a learned generator can propose new actions from a small collection of evaluated examples. A generator operating over the full space, however, can spend queries on poor proposals. We introduce ARC-GO (Adaptive Region...
 
 ### The Sequence Opinion - Issue #995: How Much Data Is in Two Words?
 - Source: The Sequence
@@ -1871,6 +1910,12 @@
 - URL: https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/
 - Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka...
 
+### FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.24425
+- Summary: Magnetic Resonance Fingerprinting (MRF) enables fast multi-parametric tissue mapping from a single, highly undersampled acquisition. However, its aggressive undersampling introduces severe aliasing artefacts into the reconstructed images. While learned image priors suppress this aliasing more...
+
 ### Spectral and Directional Approximation in Sparse Variational Gaussian Processes
 - Source: HF Daily Papers
 - Category: open-source
@@ -1918,6 +1963,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.24280
 - Summary: When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the...
+
+### Bayesian Inference on Taste Expression
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.24262
+- Summary: Modelling individual choice behaviour is fundamental in human-machine interaction, as effective collaboration relies on understanding how individuals evaluate and select among a finite set of alternatives. In this work, we develop a model to learn the choice functions of individuals from...
 
 ### On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models
 - Source: HF Daily Papers
@@ -2171,6 +2222,12 @@
 
 ## 2026-12-14
 
+### Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.25263
+- Summary: Context: Unit-test generation with large language models means choosing a temperature and, for reasoning models, an effort level. Studies usually fix the first, omit the second, and judge tests by coverage or mutation score. Objective: We measure their effect on six outcomes: line and branch...
+
 ### Elevated error rates for GPT-5.4 Scale Tier API requests in the US region
 - Source: OpenAI Status
 - Category: incidents
@@ -2271,6 +2328,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
 - Summary: A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had...
+
+### Diagnosing Silent Depth Failures on Transparent Objects
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.22514
+- Summary: Depth cameras that return nothing on glass are easier to deal with than cameras that return a plausible-but-wrong depth. To what degree commodity depth cameras fall into the latter category on transparent objects, we introduce GlassBench, a scoring system that identifies correct, missing and...
 
 ### Suspected Kazu Ransomware Operator Arrested in Morocco
 - Source: Security Week
@@ -2952,64 +3015,4 @@
 - Category: research
 - URL: https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/
 - Summary: Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10...
-
-### AI is infiltrating IVF. We don’t know if it’s actually helping.
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
-- Summary: Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI...
-
-### Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/
-- Summary: Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek.
-
-### SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
-- Summary: A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)...
-
-### Amap Launches Full-Space Unmanned Operations Platform With Hengqin Smart Island
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/amap-hengqin-full-space-unmanned-operations-platform
-- Summary: Amap released a full-space unmanned operations platform at a Dec. 10 Hengqin event to schedule drones, vehicles and vessels for what partners call China's first full-space unmanned smart island.
-
-### Kuaizhou Aerospace Completes 200-Second Test of Mingfeng LOX-Methane Vacuum Engine
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/kuaizhou-mingfeng-80-ton-lox-methane-vacuum-engine-200s-test
-- Summary: Kuaizhou Aerospace says its Mingfeng 80-ton-class LOX-methane vacuum engine finished multi-round hot-fire tests, with a longest run of 200 seconds, for Kuaizhou-6's second stage.
-
-### Garen Semi and China Resources Micro Complete Gallium Oxide Tape-Out on 6-Inch Line
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/garen-semi-china-resources-micro-gallium-oxide-6-inch-tape-out
-- Summary: Garen Semiconductor and China Resources Microelectronics say they finished a gallium oxide tape-out on a 6-inch silicon line, linking materials, design and device manufacturing.
-
-### Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/
-- Summary: There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek.
-
-### Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/
-- Summary: The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek.
-
-### GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
-- Summary: GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change...
-
-### Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html
-- Summary: The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to...
 
