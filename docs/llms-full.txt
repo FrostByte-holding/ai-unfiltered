@@ -6,6 +6,36 @@
 
 ## 2026-12-22
 
+### Missing Code Scanning/Quality runs on some PRs
+- Source: GitHub Status
+- Category: incidents
+- URL: https://www.githubstatus.com/incidents/m2td10j57zfm
+- Summary: Dec 22, 16:43 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 22, 16:43 UTC Update - Some PRs were seeing Code Scanning/Quality runs missing due to...
+
+### Hackers Accessed Data of 26.5 Million Yazio Users
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/
+- Summary: Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.
+
+### Game Over: Continue?
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/game-over-continue/
+- Summary: Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.
+
+### Bringing real-time security oversight to AI agents
+- Source: DeepMind Blog
+- Category: research
+- URL: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+- Summary: An early assessment of Google DeepMind’s built-in security oversight agent.
+
+### The Download: The year’s worst tech and biology’s AI reckoning
+- Source: MIT Tech Review AI
+- Category: research
+- URL: https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/
+- Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160;...
+
 ### Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
 - Source: Security Week
 - Category: security
@@ -237,6 +267,12 @@
 - URL: https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html
 - Summary: A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in...
 
+### Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35406
+- Summary: Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward. In practice,...
+
 ### Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters
 - Source: Hugging Face Blog
 - Category: open-source
@@ -265,11 +301,23 @@
 - URL: https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/
 - Summary: Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek.
 
+### Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35219
+- Summary: Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reported scores? We investigate all 649 public tasks through mechanical screening, human execution and review of recorded traces. We find contradictory assertions, checks...
+
 ### How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed
 - Source: Latent Space
 - Category: open-source
 - URL: https://latent.space/p/yc-ai/
 - Summary: The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...
+
+### The Depth Tax: How Looped Language Models Spend Recurrence Across Languages
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35043
+- Summary: Looped language models reuse one block of layers a variable number of times, so the depth each token receives can be raised at test time or cut short by an exit rule. However, these exit rules were designed and evaluated in English, and whether the depth they grant is shared fairly across languages...
 
 ### ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More
 - Source: The Hacker News
@@ -288,6 +336,12 @@
 - Category: security
 - URL: https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/
 - Summary: AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek.
+
+### Minimax Limits of Adaptive Averaging and Batching in SGD
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34814
+- Summary: Averaging SGD checkpoints can improve on the last iterate, while larger batches reduce gradient noise but consume more samples. We ask how much these choices can improve the worst-case guarantee under prescribed learning rates and the fixed SGD update rule. To characterize these limits, we study...
 
 ### Quest Diagnostics Data Breach Impacts 2.45 Million People
 - Source: Security Week
@@ -606,6 +660,12 @@
 - Category: research
 - URL: https://arxiv.org/abs/2612.30115
 - Summary: arXiv:2612.30115v1 Announce Type: new Abstract: Language models are increasingly pretrained on synthetic rewrites of human text, which can improve downstream generalization. This gain is puzzling, as rewriting models often benefit substantially larger learners even on capabilities they do not...
+
+### Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.33967
+- Summary: Unlearnable Examples (UEs) aim to protect data from unauthorized model training by injecting imperceptible perturbations that degrade model generalization. Existing methods typically rely on well-trained surrogate models to generate such perturbations, implicitly assuming that stronger surrogates...
 
 ### ByteDance Opens Seedance 2.6 API, Drops 480p and Draft Mode as 2.6 Flash Pricing Falls Nearly 40%
 - Source: Pandaily
@@ -2947,64 +3007,4 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.23323
 - Summary: Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to draft analysis workflows from a clinician's plain-language request. Such a system is safe only as a human-machine team: an automatic verifier accepts some drafts and routes the rest...
-
-### DeepPCB: Can AI Models Function as Practical PCB Co-Designers?
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22897
-- Summary: DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107...
-
-### The AI clone economy
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
-- Summary: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in...
-
-### Operator Language Model: a world model of PDEs with the precision of numerical solvers
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22806
-- Summary: Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a...
-
-### DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22714
-- Summary: Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention...
-
-### Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
-- Summary: Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been...
-
-### FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22691
-- Summary: 2D Gaussians offer an explicit image representation that is fast to render, but existing methods still need seconds of iterative optimization per image to reach high quality. To address this limitation, we propose FoldGI, which reaches high quality in less than one second by folding the iterative...
-
-### Evaluating Recursive Self-Improvement for Agent Token Efficiency
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22689
-- Summary: Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent...
-
-### Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
-- Summary: An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026,...
-
-### PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22668
-- Summary: Device-free human activity recognition (HAR) via Wi-Fi Channel State Information (CSI) is fundamentally restricted by domain shift. Traditional Unsupervised Domain Adaptation (UDA) and state-of-the-art statistical models suffer from a fatal Semantic Feature Stripping flaw: in the aggressive attempt...
-
-### ShinySDF: Neural Surface Rendering for Anisotropic Reflectance
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.22592
-- Summary: Reconstructing objects with anisotropic reflective materials is challenging because their appearance depends jointly on surface geometry, local tangent-frame orientation, and spatially varying specular properties. Density-based neural rendering can reproduce view-dependent effects, but volumetric...
 
