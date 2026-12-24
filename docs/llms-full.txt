@@ -6,6 +6,12 @@
 
 ## 2026-12-24
 
+### The Death of Human Code Review? — Greptile CEO Daksh Gupta
+- Source: Latent Space
+- Category: open-source
+- URL: https://latent.space/p/greptile/
+- Summary: Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...
+
 ### Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
 - Source: The Hacker News
 - Category: security
@@ -35,6 +41,12 @@
 - Category: security
 - URL: https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
 - Summary: A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.
+
+### The Sequence Opinion - Issue #1000: The CUDA Moat Paradox — Why AI could make CUDA more powerful and less defensible.
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-opinion-issue-1000-the
+- Summary: Coding agents can make it cheaper to leave NVIDIA. They can also make it harder to justify leaving.
 
 ### Increased HTTP 522 Errors in Frankfurt, Germany
 - Source: Cloudflare Status
@@ -249,6 +261,12 @@
 - URL: https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
 - Summary: Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports...
 
+### Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39656
+- Summary: Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce...
+
 ### AI Gateway TypeSafe Jev models returning 503 errors
 - Source: Cloudflare Status
 - Category: incidents
@@ -291,11 +309,23 @@
 - URL: https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
 - Summary: A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations...
 
+### SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39390
+- Summary: Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and...
+
 ### Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code
 - Source: The Hacker News
 - Category: security
 - URL: https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
 - Summary: Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role,...
+
+### M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39371
+- Summary: Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead...
 
 ### Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware
 - Source: The Hacker News
@@ -308,6 +338,12 @@
 - Category: open-source
 - URL: https://latent.space/p/openai-agentic-modes/
 - Summary: We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.
+
+### Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39258
+- Summary: In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a...
 
 ### AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe
 - Source: Security Week
@@ -332,6 +368,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
 - Summary: The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces...
+
+### The Sequence Learning Loop - Issue #999: Inside Skydive, Gemini and Inkling Interaction, Where the World Can Change Halfway Through an Answer
+- Source: The Sequence
+- Category: open-source
+- URL: https://thesequence.substack.com/p/the-sequence-learning-loop-issue-1b7
+- Summary: A deep dive into the top AI releases of last week.
 
 ### Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk
 - Source: Security Week
@@ -566,6 +608,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.38141
 - Summary: An expert can teach by example even if it makes mistakes. In online imitation learning, the learner attempts the task and asks the expert what to do in every situation it reaches. We let each answer come from a known corruption distribution with probability $η$ and ask how many episodes the learner...
+
+### RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.38131
+- Summary: Remote photoplethysmography (rPPG) recovers the blood volume pulse waveform from subtle colour and motion changes in facial video. Most deep methods regress a single waveform, yet many waveforms plausibly fit a given video, and the ground-truth label varies with measurement conditions, subject, and...
 
 
 ## 2026-12-22
@@ -2970,52 +3018,4 @@
 - Category: research
 - URL: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/
 - Summary: The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of...
-
-### Reliable Activation Steering under Sampling
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.27282
-- Summary: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such...
-
-### Modernizing enterprise infrastructure for AI
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
-- Summary: For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to...
-
-### Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.26537
-- Summary: Conversational assistants continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline. Choosing appropriately among these strategies is important, particularly when requests are...
-
-### Oracle Patches 797 Vulnerabilities With December 2026 CSPU
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
-- Summary: Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek.
-
-### $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
-- Summary: The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek.
-
-### Making data security an advantage in the AI era
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
-- Summary: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to...
-
-### Anchored Graph Reinforcement Learning with Optimization Guidance for Real-Time Airport Ground Service Vehicle Dispatching under Flight-Time Uncertainty
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.26519
-- Summary: Uncertain flight timing and evolving fleet availability complicate online coordination of heterogeneous airport ground service vehicles. We develop a reinforcement learning framework that refines vehicle selection while preserving learned flight-choice probabilities. A frozen pretrained multilayer...
-
-### Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
-- Summary: An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages....
 
