@@ -5,7 +5,7 @@
         <link>https://ai-unfiltered.com/</link>
         <description>Chinese AI • Open Source • Security • Incidents. Signal, not noise.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 25 Dec 2026 15:31:24 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 21:09:55 +0000</lastBuildDate>
         <atom:link href="https://ai-unfiltered.com/rss.xml" rel="self" type="application/rss+xml"/>
         
         <item>
@@ -261,6 +261,15 @@
             <description>Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...</description>
         </item>
         <item>
+            <title>CPE: Certified Partial Execution for Consensus-Based Program Selection</title>
+            <link>https://tldr.takara.ai/p/2612.40978</link>
+            <guid>https://tldr.takara.ai/p/2612.40978</guid>
+            <pubDate>Thu, 24 Dec 2026 13:39:09 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.40978">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>Selecting a program from language-model samples can require thousands of program-test executions after generation has finished. We introduce Certified Partial Execution (CPE), a partition-based evaluator that can determine the same candidate and complete test record as exhaustive evaluation before...</description>
+        </item>
+        <item>
             <title>CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</title>
             <link>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</link>
             <guid>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</guid>
@@ -286,6 +295,15 @@
             <source url="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">Security Week</source>
             <category>security</category>
             <description>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.</description>
+        </item>
+        <item>
+            <title>CISE: Time Series Anomaly Detection as Constrained Initial State Estimation</title>
+            <link>https://tldr.takara.ai/p/2612.40863</link>
+            <guid>https://tldr.takara.ai/p/2612.40863</guid>
+            <pubDate>Thu, 24 Dec 2026 12:05:25 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.40863">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially...</description>
         </item>
         <item>
             <title>The Sequence Opinion - Issue #1000: The CUDA Moat Paradox — Why AI could make CUDA more powerful and less defensible.</title>
@@ -324,6 +342,24 @@
             <description>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.</description>
         </item>
         <item>
+            <title>Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice</title>
+            <link>https://tldr.takara.ai/p/2612.40610</link>
+            <guid>https://tldr.takara.ai/p/2612.40610</guid>
+            <pubDate>Thu, 24 Dec 2026 08:53:08 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.40610">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed...</description>
+        </item>
+        <item>
+            <title>JASPER: Joint Action-State Prediction with Embedding Regularization</title>
+            <link>https://tldr.takara.ai/p/2612.40588</link>
+            <guid>https://tldr.takara.ai/p/2612.40588</guid>
+            <pubDate>Thu, 24 Dec 2026 08:42:41 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.40588">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time. We argue that this stems from two design choices: frozen encoders, whose representations are not shaped by prediction, and action-conditioned predictors,...</description>
+        </item>
+        <item>
             <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
             <link>https://latent.space/p/ainews-agent-oversight/</link>
             <guid>https://latent.space/p/ainews-agent-oversight/</guid>
@@ -331,6 +367,15 @@
             <source url="https://latent.space/p/ainews-agent-oversight/">Latent Space</source>
             <category>open-source</category>
             <description>December 23, 2026 — How three labs supervise the agents helping build their next models.</description>
+        </item>
+        <item>
+            <title>Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent</title>
+            <link>https://tldr.takara.ai/p/2612.40356</link>
+            <guid>https://tldr.takara.ai/p/2612.40356</guid>
+            <pubDate>Thu, 24 Dec 2026 05:29:39 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.40356">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency,...</description>
         </item>
         <item>
             <title>Elevated errors when creating Workers with static assets</title>
@@ -351,24 +396,6 @@
             <description>Dec 23, 21:18 UTCResolved - Between 18:52 and 21:18 UTC on December 23, 2026. Cloudflare experienced issues with network performance in Queretaro, Mexico. This resulted in elevated 5xx errors, latency and connection timeouts for traffic passing through this location. This incident has been resolved.</description>
         </item>
         <item>
-            <title>Interpretable Speaker Verification via a Structured Speaker World Model</title>
-            <link>https://tldr.takara.ai/p/2612.39660</link>
-            <guid>https://tldr.takara.ai/p/2612.39660</guid>
-            <pubDate>Wed, 23 Dec 2026 18:17:13 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.39660">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech...</description>
-        </item>
-        <item>
-            <title>Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers</title>
-            <link>https://tldr.takara.ai/p/2612.39656</link>
-            <guid>https://tldr.takara.ai/p/2612.39656</guid>
-            <pubDate>Wed, 23 Dec 2026 18:15:10 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.39656">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce...</description>
-        </item>
-        <item>
             <title>AI Gateway TypeSafe Jev models returning 503 errors</title>
             <link>https://www.cloudflarestatus.com/incidents/k05f87xs977v</link>
             <guid>https://www.cloudflarestatus.com/incidents/k05f87xs977v</guid>
@@ -376,15 +403,6 @@
             <source url="https://www.cloudflarestatus.com/incidents/k05f87xs977v">Cloudflare Status</source>
             <category>incidents</category>
             <description>Dec 23, 18:08 UTCResolved - Between 17:38 and 18:08 UTC on December 23, 2026, requests to TypeSafe Jev models through AI Gateway unified billing returned 503 errors. Requests using a customer&#x27;s own TypeSafe API key (BYOK) and requests to other providers were not affected by this issue. The issue...</description>
-        </item>
-        <item>
-            <title>Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</title>
-            <link>https://tldr.takara.ai/p/2612.39625</link>
-            <guid>https://tldr.takara.ai/p/2612.39625</guid>
-            <pubDate>Wed, 23 Dec 2026 17:59:36 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.39625">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability...</description>
         </item>
         <item>
             <title>The problem with crop-based jet fuel</title>
@@ -412,24 +430,6 @@
             <source url="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/">MIT Tech Review AI</source>
             <category>research</category>
             <description>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&amp;#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border...</description>
-        </item>
-        <item>
-            <title>SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation</title>
-            <link>https://tldr.takara.ai/p/2612.39390</link>
-            <guid>https://tldr.takara.ai/p/2612.39390</guid>
-            <pubDate>Wed, 23 Dec 2026 15:53:17 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.39390">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and...</description>
-        </item>
-        <item>
-            <title>M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition</title>
-            <link>https://tldr.takara.ai/p/2612.39371</link>
-            <guid>https://tldr.takara.ai/p/2612.39371</guid>
-            <pubDate>Wed, 23 Dec 2026 15:42:03 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.39371">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead...</description>
         </item>
         <item>
             <title>OpenAI Best Practices for Persistent Mode, Skydive and Dots</title>

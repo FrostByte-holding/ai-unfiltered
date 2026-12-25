@@ -225,6 +225,12 @@
 - URL: https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html
 - Summary: A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea...
 
+### CPE: Certified Partial Execution for Consensus-Based Program Selection
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.40978
+- Summary: Selecting a program from language-model samples can require thousands of program-test executions after generation has finished. We introduce Certified Partial Execution (CPE), a partition-based evaluator that can determine the same candidate and complete test record as exhaustive evaluation before...
+
 ### CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
 - Source: Security Week
 - Category: security
@@ -242,6 +248,12 @@
 - Category: security
 - URL: https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
 - Summary: A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.
+
+### CISE: Time Series Anomaly Detection as Constrained Initial State Estimation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.40863
+- Summary: A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially...
 
 ### The Sequence Opinion - Issue #1000: The CUDA Moat Paradox — Why AI could make CUDA more powerful and less defensible.
 - Source: The Sequence
@@ -278,6 +290,18 @@
 - Category: security
 - URL: https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/
 - Summary: The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.
+
+### Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.40610
+- Summary: Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed...
+
+### JASPER: Joint Action-State Prediction with Embedding Regularization
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.40588
+- Summary: World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time. We argue that this stems from two design choices: frozen encoders, whose representations are not shaped by prediction, and action-conditioned predictors,...
 
 ### [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines
 - Source: Latent Space
@@ -326,6 +350,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html
 - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -...
+
+### Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.40356
+- Summary: We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency,...
 
 ### (Why) Are AI Models Dishonest?
 - Source: arXiv AI
@@ -2992,34 +3022,4 @@
 - Category: research
 - URL: https://arxiv.org/abs/2612.25247
 - Summary: arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven...
-
-### RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.25282
-- Summary: arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as...
-
-### Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.25352
-- Summary: arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs...
-
-### Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.25357
-- Summary: arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why...
-
-### Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.25373
-- Summary: arXiv:2612.25373v1 Announce Type: new Abstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term...
-
-### A Laboratory Model for Studying a Simplified Transformer
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.25429
-- Summary: arXiv:2612.25429v1 Announce Type: new Abstract: A Transformer used in practice is a complex model with many interacting components. This makes it difficult to understand what each component does and how the model learns to solve a task. To study these questions, we propose a laboratory model: a...
 
