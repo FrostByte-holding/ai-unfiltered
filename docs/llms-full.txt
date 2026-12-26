@@ -1320,6 +1320,12 @@
 - URL: https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
 - Summary: OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt...
 
+### MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36561
+- Summary: Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this...
+
 ### CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue
 - Source: HF Daily Papers
 - Category: open-source
@@ -1566,6 +1572,12 @@
 - URL: https://tldr.takara.ai/p/2612.36230
 - Summary: Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in...
 
+### SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36192
+- Summary: Carrying large objects through cluttered environments is an important capability for robots in daily assistance, logistics, and workplaces, requiring coordinated whole-body motion, object control, and obstacle avoidance. Yet learning this capability remains underexplored, partly due to the scarcity...
+
 ### [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy
 - Source: Latent Space
 - Category: open-source
@@ -1634,6 +1646,12 @@
 - Category: security
 - URL: https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
 - Summary: The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court...
+
+### GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35943
+- Summary: Online batch selection reduces LLM training cost by replacing a candidate batch with a smaller informative subset. Existing selection methods often rely on held-out validation data, while their objectives may lack approximation guarantees. We introduce GhostMatch, a validation-free method that...
 
 ### How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
 - Source: Latent Space
@@ -1734,6 +1752,12 @@
 - Category: incidents
 - URL: https://www.cloudflarestatus.com/incidents/afbqfnpw4xve
 - Summary: Dec 21, 14:40 UTCMonitoring - A fix has been implemented and we are monitoring the results. Impact was observed between 13:35 and 13:51 UTC.Dec 21, 14:27 UTCInvestigating - Cloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this...
+
+### Homogenization Without Repetition in Verifiable LLM Post-Training
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34832
+- Summary: Homogenization and knowledge collapse persist in large language models even when answers are valid and distinct. A model can write seven different valid melodies yet skip low notes human tunes repeat, or pass Python tests with one dynamic-programming template, missing variants and closed forms....
 
 ### 2026: The Year Cybersecurity Changed Speed
 - Source: Security Week
@@ -1836,6 +1860,12 @@
 - Category: security
 - URL: https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/
 - Summary: OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek.
+
+### Seeing Through Corneal Reflections: Open-Vocabulary Object Recognition from Corneal Imagery
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34491
+- Summary: The human cornea naturally reflects the surrounding scene, providing an unobtrusive modality for ambient perception. However, corneal reflections are severely degraded by iris texture interference, spherical distortion, motion blur, and optical attenuation, making direct semantic recognition highly...
 
 ### British Tax Agency Data Breach Impacts 8.5 Million
 - Source: Security Week
@@ -2995,34 +3025,4 @@
 - Category: security
 - URL: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
 - Summary: Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek.
-
-### A Benchmark for Compact Aerial Face Recognition Across Acquisition Days
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28378
-- Summary: We investigate how well compact models recognize faces recorded from unmanned aerial vehicles on different days. We introduce a benchmark with fixed training, calibration, and test sets on P-DESTRE and evaluate the transfer of verification thresholds to DroneFace. We compare ZACH-ViT and its...
-
-### Code Execution Flaw in Cisco Firewalls Exploited in Attacks
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
-- Summary: CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek.
-
-### Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28329
-- Summary: Hybrid CPU--GPU inference serves a Mixture-of-Experts (MoE) model too large for GPU memory by computing some experts on the host CPU. With tensor parallelism, one GPU adds the CPU experts' output to its partial before the all-reduce of the partials, so the all-reduce waits for the CPU, the slowest...
-
-### Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28298
-- Summary: Foundation models (FMs) are trained to learn generalizable features that can be adapted to downstream tasks with limited labeled data. However, their features may encode cohort-specific information that could bias downstream classifiers toward the cohort used for adaptation. We investigated whether...
-
-### GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28293
-- Summary: Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, runtime behavior, and visual feedback consistent. As design requirements evolve, mechanics may be added, revised, or withdrawn, so verification needs to evolve with each version...
 
