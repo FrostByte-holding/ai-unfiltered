@@ -6,6 +6,12 @@
 
 ## 2026-12-26
 
+### Dashboard unavailable for some users
+- Source: Cloudflare Status
+- Category: incidents
+- URL: https://www.cloudflarestatus.com/incidents/51k7cxbjprwx
+- Summary: Dec 26, 22:28 UTCResolved - This incident has been resolved.Dec 26, 22:18 UTCMonitoring - A fix has been implemented and we are monitoring the results.Dec 26, 21:54 UTCIdentified - Some users are unable to load the Cloudflare Dashboard. The data plane traffic is not impacted.
+
 ### Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
 - Source: The Hacker News
 - Category: security
@@ -675,6 +681,12 @@
 
 ## 2026-12-23
 
+### Equilibrium Adaptation of Foundation Models for MRI Reconstruction
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39993
+- Summary: Medical foundation models (FMs) offer access to rich visual representations learned from multimodal datasets substantially larger than raw k-space datasets typically available to build MRI reconstruction models. However, their use in MRI has primarily focused on downstream image analysis, whereas...
+
 ### Network Performance Issues in Queretaro, Mexico
 - Source: Cloudflare Status
 - Category: incidents
@@ -740,6 +752,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html
 - Summary: Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. "Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp...
+
+### S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39461
+- Summary: Drones routinely survey the same area at different times of day. We aim to reconstruct such a scene once and re-render it at any time within the captured span, with cast shadows that follow the sun. This requires an albedo with minimal cast-shadow contamination and a sun direction determined by...
 
 ### Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords
 - Source: The Hacker News
@@ -1146,6 +1164,12 @@
 - URL: https://www.cloudflarestatus.com/incidents/ajr2y78eq34b
 - Summary: Dec 22, 22:06 UTCResolved - This incident has been resolved.Dec 22, 21:01 UTCInvestigating - Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail....
 
+### One Session or Many? Comparing How LLM Agents Search Code for Specification Violations
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.37939
+- Summary: A software specification describes in natural language what a program should do and how it is built, from user scenarios and functional requirements to interfaces and architecture. Checking code against such a document differs from reviewing a pull request. A pull request comes with a diff that...
+
 ### Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
 - Source: The Hacker News
 - Category: security
@@ -1337,6 +1361,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
 - Summary: The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec,...
+
+### SFFS: Sparse FlashAttention with FP8 Softmax
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36450
+- Summary: Faster matrix multiplication has exposed softmax exponentiation as a bottleneck in long-context attention. From NVIDIA H100 to B200, peak BF16 matrix throughput doubled per streaming multiprocessor per cycle, while exponential throughput stayed constant. Blackwell Ultra and Rubin address this...
 
 ### Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation
 - Source: HF Daily Papers
@@ -1658,6 +1688,12 @@
 - Category: open-source
 - URL: https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/
 - Summary: How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans
+
+### ARVA: Evaluating Geographic Robustness in Earth-Observation Foundation Models for Agricultural Deployment
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35743
+- Summary: Earth-observation foundation models (EOFMs) are commonly evaluated with lightweight probes over frozen representations. Their geographic generalization is typically summarized by a single in-distribution to out-of-distribution (ID-OOD) gap, from a probe trained on source regions and tested on a...
 
 ### Why biologists sense an AI reckoning ahead
 - Source: MIT Tech Review AI
@@ -2989,40 +3025,4 @@
 - Category: security
 - URL: https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
 - Summary: Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.
-
-### Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
-- Summary: Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek.
-
-### Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html
-- Summary: Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's...
-
-### Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28430
-- Summary: When a discrete action space is too large to enumerate within the query budget, a learned generator can propose new actions from a small collection of evaluated examples. A generator operating over the full space, however, can spend queries on poor proposals. We introduce ARC-GO (Adaptive Region...
-
-### The Sequence Opinion - Issue #995: How Much Data Is in Two Words?
-- Source: The Sequence
-- Category: open-source
-- URL: https://thesequence.substack.com/p/the-sequence-opinion-issue-995-how
-- Summary: The cheaper synthetic data gets, the more I&#8217;d pay for certain kinds of human data.
-
-### Why is the world so worried about China’s control of rare earths?
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
-- Summary: Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you...
-
-### Abbott Data Breach Reportedly Impacts 14.5 Million People
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
-- Summary: Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek.
 
