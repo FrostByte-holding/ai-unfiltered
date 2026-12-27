@@ -767,6 +767,12 @@
 - URL: https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
 - Summary: Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports...
 
+### Auditing language models trained to deny their behaviors: What statement likelihoods reveal
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.39708
+- Summary: Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate...
+
 ### Interpretable Speaker Verification via a Structured Speaker World Model
 - Source: HF Daily Papers
 - Category: open-source
@@ -982,6 +988,12 @@
 - Category: security
 - URL: https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/
 - Summary: Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek.
+
+### A Pruned Multi-Scale Large-Kernel CNN for Data-Limited Brain Tumor MRI Classification
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.38628
+- Summary: Medical image classification often requires capturing both fine-grained lesion characteristics and long-range contextual information from limited labeled data. However, conventional CNN architectures primarily expand the receptive field through deeper networks and repeated downsampling, which...
 
 ### Memory as Program: Should Agents Run Their Experience Instead of Rereading It?
 - Source: HF Daily Papers
@@ -1381,6 +1393,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.36835
 - Summary: Convex formulations of entropy-regularized robust Markov decision processes can be difficult to solve numerically when state values differ widely. We derive an exact convex $Q$-formulation for finite discounted problems with $(s,a)$-rectangular Kullback-Leibler ambiguity sets. We control the scale...
+
+### Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36829
+- Summary: Group-in-Group Policy Optimization (GiGPO) improves credit assignment in reinforcement learning for LLM agents by comparing the returns of actions already executed at the same state. Comparing more candidate actions could improve action selection and provide additional learning signals. However,...
 
 ### Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
 - Source: Security Week
@@ -1971,6 +1989,12 @@
 - URL: https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
 - Summary: Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script...
 
+### Self-Managing Agent Teams Achieve Collective Intelligence
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34628
+- Summary: Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a...
+
 ### The Sequence Chat - Issue 997: Goodfire’s Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment
 - Source: The Sequence
 - Category: open-source
@@ -2006,6 +2030,12 @@
 - Category: security
 - URL: https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/
 - Summary: OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek.
+
+### Detecting Hallucinations on the Fly with Ensembles of Linear Probes
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34542
+- Summary: Automatically detecting hallucinations in large language models (LLMs) is essential for the reliability and safety of AI. Existing internal-representation-based detectors achieve strong accuracy but often require costly post-generation processing. We propose FLEET, a hallucination detection method...
 
 ### Seeing Through Corneal Reflections: Open-Vocabulary Object Recognition from Corneal Imagery
 - Source: HF Daily Papers
@@ -2998,33 +3028,4 @@
 - Category: research
 - URL: https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
 - Summary: Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s...
-
-### Elevated errors with ChatGPT conversations
-- Source: OpenAI Status
-- Category: incidents
-- URL: https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC
-- Summary: Status: ResolvedAll affected services are operating normally again.Affected components Conversations (Operational)
-
-### Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
-
-### Increased HTTP Response Times
-- Source: Cloudflare Status
-- Category: incidents
-- URL: https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5
-- Summary: Dec 17, 17:15 UTCInvestigating - Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times. Additionally, some R2 requests may fail with a...
-
-### Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.29045
-- Summary: Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the...
-
-### Incident with GitHub Services
-- Source: GitHub Status
-- Category: incidents
-- URL: https://www.githubstatus.com/incidents/0vblkkm11jp4
-- Summary: Dec 17, 16:00 UTC Resolved - On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com.The affected databases have...
 
