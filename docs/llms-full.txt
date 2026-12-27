@@ -6,6 +6,17 @@
 
 ## 2026-12-27
 
+### Dedicated cryptanalysis safeguards for Gemini
+- Source: DeepMind Blog
+- Category: research
+- URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+
+### Some Claude Code on the web and Claude Cowork sessions unresponsive
+- Source: Anthropic Status
+- Category: incidents
+- URL: https://status.claude.com/incidents/vvbkfxvwkx5m
+- Summary: Dec 27, 13:14 UTC Resolved - The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on...
+
 ### Hongxin Electronics Unit, Zhejiang Lab and Partner Plan Linked Space AI Constellations
 - Source: Pandaily
 - Category: chinese-ai
@@ -729,6 +740,12 @@
 - URL: https://tldr.takara.ai/p/2612.40183
 - Summary: Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the trigger-then-decode loop decodes every...
 
+### EpiFine: Learning a Metric Relative Pose Regressor from Unlabeled Image Pairs with Epipolar-Guided Multi-Constraint Supervision
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.40170
+- Summary: Estimating relative camera pose from an image pair is a fundamental computer vision task. Practical applications such as robotics and augmented reality require metric scale, but many existing methods recover only up-to-scale translation. Metric relative pose regression methods offer fast inference,...
+
 
 ## 2026-12-23
 
@@ -1215,6 +1232,12 @@
 
 ## 2026-12-22
 
+### Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.38005
+- Summary: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At...
+
 ### Cloudflare Email Sending Setup Issues
 - Source: Cloudflare Status
 - Category: incidents
@@ -1394,6 +1417,12 @@
 - Category: security
 - URL: https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
 - Summary: The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.
+
+### Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36623
+- Summary: Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions...
 
 ### Accelerating R3GANs
 - Source: HF Daily Papers
@@ -1746,6 +1775,12 @@
 - URL: https://tldr.takara.ai/p/2612.35943
 - Summary: Online batch selection reduces LLM training cost by replacing a candidate batch with a smaller informative subset. Existing selection methods often rely on held-out validation data, while their objectives may lack approximation guarantees. We introduce GhostMatch, a validation-free method that...
 
+### Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35937
+- Summary: Social bots have been used to spread misinformation and manipulate online discussion, and bots powered by large language models (LLMs) post human-like content that static classifiers can fail to detect. A dynamic, platform-neutral bot detection method, OMNI-A, is developed that integrates...
+
 ### How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
 - Source: Latent Space
 - Category: open-source
@@ -1769,6 +1804,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.35513
 - Summary: High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the...
+
+### Signals and Limits of Black-Box Text Watermark Detection
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35509
+- Summary: Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a...
 
 ### Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365
 - Source: The Hacker News
@@ -2986,46 +3027,4 @@
 - Category: incidents
 - URL: https://www.githubstatus.com/incidents/0vblkkm11jp4
 - Summary: Dec 17, 16:00 UTC Resolved - On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com.The affected databases have...
-
-### Top 5 AI Software Development Trends of 2026
-- Source: Latent Space
-- Category: open-source
-- URL: https://latent.space/p/top-5-ai-dev-trends-2026/
-- Summary: Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!
-
-### PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html
-- Summary: The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two...
-
-### AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
-- Summary: Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying...
-
-### Redis Development Systems Hacked, Customer Data Exposed
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
-- Summary: A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek.
-
-### Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28806
-- Summary: Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over...
-
-### Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.28790
-- Summary: ITSM tickets contain heterogeneous information combining textual, categorical, and numerical data. In this study, we investigate the use of real data to predict SLA violations and ticket resolution time of tickets. We adapt the MMoTE multi-task model to our use case and combine it with Dual...
-
-### AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html
-- Summary: A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real...
 
