@@ -4,7 +4,52 @@
 > Updated every 4 hours. Links to original sources.
 
 
+## 2026-12-28
+
+### Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+- Summary: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected...
+
+### Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+- Summary: A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend,...
+
+### Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+- Summary: Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service...
+
+### Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+- Summary: Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent...
+
+### China Mobile Beijing's Thousand-Card Computing Center Runs at Full Load in Its First Month
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load
+- Summary: China Mobile Beijing's thousand-card computing center, built on Moore Threads MTT S5000 GPUs, ran at full load in its first month with 1,500P of AI compute.
+
+### New Unigroup Says Its Chip Subsidiary's 3D Near-Memory GPGPU Has Been Powered On in Tianjin
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/new-unigroup-3d-near-memory-gpgpu-chip-powered-on-tianjin
+- Summary: New Unigroup says a chip subsidiary's 3D near-memory GPGPU was powered on in Tianjin on December 23, stacking DRAM above logic dies without HBM3 or HBM4.
+
+
 ## 2026-12-27
+
+### Dashboard unavailable for some users
+- Source: Cloudflare Status
+- Category: incidents
+- URL: https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p
+- Summary: Dec 27, 22:35 UTCResolved - This incident has been resolved.Dec 27, 21:22 UTCMonitoring - Some users are unable to load the Cloudflare Dashboard. The data plane traffic is not impacted.
 
 ### Dedicated cryptanalysis safeguards for Gemini
 - Source: DeepMind Blog
@@ -427,6 +472,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.41372
 - Summary: Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As...
+
+### RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.41368
+- Summary: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General...
 
 ### PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
 - Source: The Hacker News
@@ -1436,6 +1487,12 @@
 - URL: https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
 - Summary: The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.
 
+### Open-World 4D Visual Grounding in Dynamic Point Cloud Sequences
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36647
+- Summary: Current 3D visual grounding approaches struggle in dynamic real-world scenarios where objects move and deform over time, as they are inherently constrained by static environmental assumptions. In this work, we introduce 4D visual grounding, a novel task of localizing language-described targets in...
+
 ### Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support
 - Source: HF Daily Papers
 - Category: open-source
@@ -1706,6 +1763,12 @@
 - URL: https://arxiv.org/abs/2612.31735
 - Summary: arXiv:2612.31735v1 Announce Type: new Abstract: Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted...
 
+### Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36266
+- Summary: Activation steering modifies model behavior at inference time using directions extracted from internal representations. For reasoning calibration, vectors extracted from one domain can transfer to others, but the geometric basis of this transfer, its dependence on the model, and the benefits of...
+
 ### Identifying Semantic Changes Across Arbitrary Resolutions
 - Source: HF Daily Papers
 - Category: open-source
@@ -1870,6 +1933,12 @@
 - URL: https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html
 - Summary: A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka...
 
+### Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.35284
+- Summary: Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid...
+
 ### From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
 - Source: Hugging Face Blog
 - Category: open-source
@@ -1904,6 +1973,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
 - Summary: Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software...
+
+### Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34915
+- Summary: Open small language models can turn shop-floor text into a knowledge graph inside the plant, usually grounded by the domain's ontology in their prompt; how much the ontology itself adds, beyond the names of its terms, is rarely isolated. We measure it on the CiP-DMD production logs, where five open...
 
 ### Increased HTTP Errors in Amsterdam
 - Source: Cloudflare Status
@@ -2956,76 +3031,4 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/ant-international-antom-3-in-1-transformer-7b-payment-foundation-model
 - Summary: Ant International detailed Antom 3-in-1 Transformer, a 7B payment foundation model that unifies sequence, tabular, and graph signals and cut production payment losses by 37.88%.
-
-### FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground
-- Summary: Chinese robotics firm FEAGINE opened a free API and online simulation Playground for Fi-1-Preview, a 36B Physical VLM built for cross-embodiment robotic manipulation.
-
-### DeepSeek Launches Voice Assistant With Four Voice Options and iOS Dynamic Island Support
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/deepseek-voice-assistant-four-voices-ios-dynamic-island-android-capsule
-- Summary: DeepSeek rolled out a Voice Assistant feature with four voice options, an intelligent search toggle, and system-level lock-screen call controls on iOS and Android.
-
-### Infinigence AI Launches EvoInf Open-Source Community With Four Chinese Chip Platforms
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/infinigence-ai-evoinf-open-source-community-ascend-metax-hygon-moore-threads
-- Summary: Infinigence AI initiated the EvoInf open-source community with three AI infrastructure optimization agents and Day-0 support for Huawei Ascend, MetaX, Hygon, and Moore Threads.
-
-### The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/qwen4-harness-adapters
-
-
-## 2026-12-17
-
-### OnePlus Launches Turbo 7 Series With Snap-On Wind God Armor Cooler and 10,000mAh Battery
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/oneplus-turbo-7-series-wind-god-armor-cooler-10000mah-battery
-- Summary: OnePlus launched the Turbo 7 Pro and Turbo 7 in China, pairing a bundled snap-on cooling fan and 185Hz display with a 10,000mAh battery option, from 2,649 yuan.
-
-### Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/nvidia/nemotron-decide-handoff
-
-### Energy--reliability tradeoffs at the limits of CMOS voltage scaling
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.29625
-- Summary: AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \emph{reliably unreliable} digital processors: this work develops a complete physical theory of the \emph{energy-reliability tradeoffs} inherent to this new type of hardware, opening the door to system...
-
-### Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
-- Summary: A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed...
-
-### Adding segmentation and text-free pointing to vLLM for Molmo 3
-- Source: Hugging Face Blog
-- Category: open-source
-- URL: https://huggingface.co/blog/allenai/molmo3-vllm
-
-### ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories
-- Source: The Hacker News
-- Category: security
-- URL: https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html
-- Summary: How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this...
-
-### PHP Security Updates Resolve Critical Code Execution Vulnerabilities
-- Source: Security Week
-- Category: security
-- URL: https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
-- Summary: The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.
-
-### Longevity seekers are usually the bad guys. One couple wants to flip the script.
-- Source: MIT Tech Review AI
-- Category: research
-- URL: https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
-- Summary: Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s...
 
