@@ -4,6 +4,27 @@
 > Updated every 4 hours. Links to original sources.
 
 
+## 2026-12-29
+
+### Ant Digital Technologies Open-Sources DT-OCR-1.0, a 0.8B Document Parsing Model
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/ant-digital-technologies-dt-ocr-1-0-document-parsing-model
+- Summary: Ant Digital Technologies has open-sourced DT-OCR-1.0, a 0.8B document parsing model fine-tuned from Qwen3.5. It reports a 97.83 score on OmniDocBench v1.6.
+
+### Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control
+- Summary: Tencent Hunyuan released Hypa, a framework that lets coding agents control robots. It says Hy4-Hypa raised dual-arm simulation success from 34.0% to 64.7%.
+
+### Baidu's Kunlunxin Explores Radiation-Resistant Chip Changes With Space Computing Firms
+- Source: Pandaily
+- Category: chinese-ai
+- URL: https://pandaily.com/baidu-kunlunxin-space-computing-radiation-resistant-chip-joint-validation
+- Summary: Baidu AI Cloud says it is exploring radiation-resistant changes to Kunlunxin chips with space computing startups, with joint validation expected in the second half of 2027.
+
+
 ## 2026-12-28
 
 ### Network Route Leak
@@ -17,6 +38,30 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
 - Summary: Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started...
+
+### React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+- Summary: Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's...
+
+### Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+- Summary: Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run...
+
+### CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+- Summary: Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single...
+
+### Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
+- Summary: Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI...
 
 ### AI Search Billing
 - Source: Cloudflare Status
@@ -95,6 +140,18 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model
 - Summary: Dexmal has open-sourced DM1-Flash, a 5-billion-parameter robot foundation model. The company reports a 62.92% zero-shot success rate across 178 real-robot tasks.
+
+### Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups
+- Source: The Hacker News
+- Category: security
+- URL: https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+- Summary: A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on...
+
+### Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/
+- Summary: Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.
 
 ### Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
 - Source: The Hacker News
@@ -568,6 +625,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.41368
 - Summary: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General...
+
+### Who Promised What? Role Binding in Three-Bit Messages
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.41211
+- Summary: A summary can identify who confirmed a booking while leaving the reader unable to tell whether anyone declined. We study a writer that summarizes three suppliers' replies before seeing the reader's question. One supplier confirms, one makes a conditional offer and one declines. We change one reply...
 
 ### PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
 - Source: The Hacker News
@@ -1685,6 +1748,12 @@
 - URL: https://tldr.takara.ai/p/2612.36403
 - Summary: Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, including electron counting fluctuations, detector anomalies, and scan distortions. STEM image restoration requires suppressing these degradations while preserving atomic-column...
 
+### Non-Stationary Quantum Bandits under a Variation Budget
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36392
+- Summary: We study stochastic multi-armed bandits whose mean rewards change over time. Quantum mean estimation can use fewer queries than classical sampling. It produces one estimate from many queries to the same arm. If the mean changes during the computation, the learner cannot give earlier queries less...
+
 ### How Cut Layers and Protocols Shape the Generalization of Split Learning
 - Source: HF Daily Papers
 - Category: open-source
@@ -1958,6 +2027,12 @@
 
 ## 2026-12-21
 
+### HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.36015
+- Summary: LLM agents read emails, files, and web pages that an attacker can write, and a hidden instruction can make the agent act for the attacker without any runtime signal of compromise. Deception promises such a signal: a decoy that no legitimate task touches should only be touched by a hijacked agent....
+
 ### Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
 - Source: Krebs on Security
 - Category: security
@@ -2136,6 +2211,12 @@
 - URL: https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/
 - Summary: Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek.
 
+### Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34794
+- Summary: Search-query moderation requires a model to distinguish harmful requests from legitimate searches in just a few words and to defer a decision when the available context is insufficient. We ask what reinforcement learning adds to supervised fine-tuning (SFT) when a small model learns these judgments...
+
 ### Max-Severity Vulnerabilities Patched in Apache Traffic Server
 - Source: Security Week
 - Category: security
@@ -2189,6 +2270,12 @@
 - Category: open-source
 - URL: https://tldr.takara.ai/p/2612.34628
 - Summary: Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a...
+
+### Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.34622
+- Summary: We introduce \textbf{Hy-World 3}, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation....
 
 ### The Sequence Chat - Issue 997: Goodfire’s Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment
 - Source: The Sequence
@@ -2947,88 +3034,4 @@
 - Source: Hugging Face Blog
 - Category: open-source
 - URL: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
-
-### A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.27260
-- Summary: arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain....
-
-### Reliable Activation Steering under Sampling
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.27282
-- Summary: arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and...
-
-### From Assistants to Coworkers: AI Agents in the Enterprise
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.27320
-- Summary: arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes...
-
-### Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.27331
-- Summary: arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly...
-
-### Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents
-- Source: arXiv AI
-- Category: research
-- URL: https://arxiv.org/abs/2612.27408
-- Summary: arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence,...
-
-### Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.27266
-- Summary: arXiv:2612.27266v1 Announce Type: new Abstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction,...
-
-### Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.27307
-- Summary: arXiv:2612.27307v1 Announce Type: new Abstract: Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency...
-
-### LeShell: Planning on the Gaussian Shell of LeWorldModel
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.27309
-- Summary: arXiv:2612.27309v1 Announce Type: new Abstract: LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\sqrt{d_z}$. Distant states are nearly...
-
-### Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.27313
-- Summary: arXiv:2612.27313v1 Announce Type: new Abstract: Forecasting electricity prices or solar power often relies on external forecasts of future demand or weather, yet existing models treat incoming covariates as static inputs, bypassing internal covariate rollout or discarding it once an external...
-
-### $\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \& ensemble deep Randomized Learning
-- Source: arXiv Machine Learning
-- Category: research
-- URL: https://arxiv.org/abs/2612.27321
-- Summary: arXiv:2612.27321v1 Announce Type: new Abstract: RVFL networks enable efficient training by keeping the random input-to-hidden weights fixed and estimating only the output weights using standard ridge regularization. The output layer of RVFL combines the hidden features with the original inputs,...
-
-### CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.27273
-- Summary: arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically...
-
-### MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.27322
-- Summary: arXiv:2612.27322v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the...
-
-### Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.27329
-- Summary: arXiv:2612.27329v1 Announce Type: new Abstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whenever the...
-
-### Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction
-- Source: arXiv NLP
-- Category: research
-- URL: https://arxiv.org/abs/2612.27409
-- Summary: arXiv:2612.27409v1 Announce Type: new Abstract: Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients...
 
