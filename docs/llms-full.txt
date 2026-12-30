@@ -6,6 +6,18 @@
 
 ## 2026-12-30
 
+### Run start delays for Actions runners
+- Source: GitHub Status
+- Category: incidents
+- URL: https://www.githubstatus.com/incidents/7tc25rmr251l
+- Summary: Dec 30, 21:27 UTC Update - We have identified a cause for the delayed GitHub Actions runner assignments and we are rolling out a mitigation. Dec 30, 20:53 UTC Update - We are investigating similar impact to standard runners along with self-hosted and larger runners.Delayed runner assignments are...
+
+### CISA Urges Immediate Patching of Seven Exploited Vulnerabilities
+- Source: Security Week
+- Category: security
+- URL: https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
+- Summary: The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek.
+
 ### Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds
 - Source: The Hacker News
 - Category: security
@@ -273,6 +285,12 @@
 - URL: https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/
 - Summary: A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.
 
+### ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.47041
+- Summary: Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem:...
+
 ### Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
 - Source: The Hacker News
 - Category: security
@@ -290,6 +308,12 @@
 - Category: security
 - URL: https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
 - Summary: Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host...
+
+### Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.46587
+- Summary: Before a medical visit, a patient asks an AI assistant, "What could this be, and can it wait?" Both answers may hinge on a symptom the patient mentions only if asked. Scoring advice alone cannot distinguish better questioning from better use of the same facts. It gives little guidance on which...
 
 ### CISO Conversations: James Blake, CISO of CISOs
 - Source: Security Week
@@ -345,6 +369,12 @@
 - URL: https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/
 - Summary: In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix...
 
+### Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.46279
+- Summary: Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that...
+
 ### PaperCut Rolls Out Patches for Exploited Zero-Days
 - Source: Security Week
 - Category: security
@@ -356,6 +386,12 @@
 - Category: security
 - URL: https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/
 - Summary: The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek.
+
+### The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.46169
+- Summary: When a camera on a tripod zooms in, a feed-forward 3D model estimates that the camera moved forward. Such models predict camera poses, depth maps and focal lengths from a few images in a single forward pass, but when a pose is wrong, its cause usually remains unknown. We show that an incorrect...
 
 ### Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
 - Source: The Hacker News
@@ -500,6 +536,12 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/baidu-kunlunxin-space-computing-radiation-resistant-chip-joint-validation
 - Summary: Baidu AI Cloud says it is exploring radiation-resistant changes to Kunlunxin chips with space computing startups, with joint validation expected in the second half of 2027.
+
+### Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.45694
+- Summary: Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configurations: automation of customer-facing interactions and augmentation of frontline employees. This paper examines both configurations in production operations at a Brazilian...
 
 
 ## 2026-12-28
@@ -2987,46 +3029,4 @@
 - Category: chinese-ai
 - URL: https://pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent
 - Summary: Nanjing University's Multimodal Intelligence Group open-sourced MiniSkydive, an Apache-2.0 desktop agent with full-duplex voice control and about 320 ms response latency.
-
-### Meituan Launches New Xiaomei Personal Agent App With AI Wallet for Budgeted Ordering
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/meituan-xiaomei-personal-agent-app-ai-wallet-budgeted-ordering
-- Summary: Meituan launched a new Xiaomei app built on a personal agent architecture, adding an AI Wallet where users set budget limits and confirm spending above them.
-
-### TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source
-- Summary: TaichuAI open-sourced ZDTaichu5.1-4B, a 4B multimodal embodied model for spatial reasoning and long-horizon robot tasks, with weights on Hugging Face and ModelScope.
-
-### DeepSeek V4.1 Flash 1214 Logs 110 Trillion Tokens in First Week on OpenRouter, Topping Weekly Chart
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/deepseek-v4-1-flash-1214-openrouter-first-week-110-trillion-tokens
-- Summary: DeepSeek V4.1 Flash 1214 processed 110 trillion tokens in its first week on OpenRouter, topping the weekly chart as DeepSeek models took the top three places.
-
-### Huawei Pangu Team Rewrites and Open-Sources Indexer, Grouped SFA and mHC Operators for Ascend
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/huawei-pangu-open-sources-indexer-grouped-sfa-mhc-operators-ascend
-- Summary: Huawei's Pangu team rewrote the Indexer, Grouped SFA and mHC operators for Ascend, reporting 2x to 3.5x speedups on Atlas A3 and 3.34x for mHC on Ascend 950.
-
-### From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.34105
-- Summary: Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective,...
-
-### Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.34047
-- Summary: Large Language Models (LLMs) and coding agents increasingly operate in software engineering environments containing contextual artifacts such as test suites, execution traces, and intermediate outputs. While these artifacts can assist task completion, they may also be irrelevant, outdated, or...
-
-### T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.34037
-- Summary: Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance....
 
