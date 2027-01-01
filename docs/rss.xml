@@ -5,9 +5,18 @@
         <link>https://ai-unfiltered.com/</link>
         <description>Chinese AI • Open Source • Security • Incidents. Signal, not noise.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 12:17:01 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 21:59:53 +0000</lastBuildDate>
         <atom:link href="https://ai-unfiltered.com/rss.xml" rel="self" type="application/rss+xml"/>
         
+        <item>
+            <title>Elevated R2 Latency</title>
+            <link>https://www.cloudflarestatus.com/incidents/j3evxpmhjttq</link>
+            <guid>https://www.cloudflarestatus.com/incidents/j3evxpmhjttq</guid>
+            <pubDate>Fri, 01 Jan 2027 20:36:00 +0000</pubDate>
+            <source url="https://www.cloudflarestatus.com/incidents/j3evxpmhjttq">Cloudflare Status</source>
+            <category>incidents</category>
+            <description>Jan 1, 20:36 UTCMonitoring - A fix has been implemented and we are monitoring the results.Jan 1, 20:01 UTCInvestigating - Cloudflare has observed improved R2 request latency on several routes from Western Europe to North America and Asia-Pacific. Some R2 requests between Western Europe and North...</description>
+        </item>
         <item>
             <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
             <link>https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</link>
@@ -261,6 +270,33 @@
             <description>Dec 31, 19:32 UTC Update - A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don&#x27;t see your plan, please don&#x27;t buy again: go to Settings &gt; Billing &gt; Restore purchases, and try again in a few minutes if the first...</description>
         </item>
         <item>
+            <title>Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores</title>
+            <link>https://tldr.takara.ai/p/2612.50984</link>
+            <guid>https://tldr.takara.ai/p/2612.50984</guid>
+            <pubDate>Thu, 31 Dec 2026 17:42:53 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.50984">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a...</description>
+        </item>
+        <item>
+            <title>TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models</title>
+            <link>https://tldr.takara.ai/p/2612.50431</link>
+            <guid>https://tldr.takara.ai/p/2612.50431</guid>
+            <pubDate>Thu, 31 Dec 2026 13:05:20 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.50431">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers. We present TARJMAN, a parallel corpus of 35,287 Darija-MSA sentence pairs (206,670 Darija and 214,617...</description>
+        </item>
+        <item>
+            <title>Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems</title>
+            <link>https://tldr.takara.ai/p/2612.50230</link>
+            <guid>https://tldr.takara.ai/p/2612.50230</guid>
+            <pubDate>Thu, 31 Dec 2026 10:51:15 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.50230">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>Machine learning (ML) is widely used in research on building energy systems, but little is known about reproducibility and model evaluation practices in this field. Using a structured checklist, we assessed a stratified random sample of 215 journal articles published between 2017 and 2026 that...</description>
+        </item>
+        <item>
             <title>In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</title>
             <link>https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/</link>
             <guid>https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/</guid>
@@ -297,6 +333,15 @@
             <description>Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of...</description>
         </item>
         <item>
+            <title>Rather Than Enforcing Gaussianity, Optimize Noise with Muon</title>
+            <link>https://tldr.takara.ai/p/2612.50115</link>
+            <guid>https://tldr.takara.ai/p/2612.50115</guid>
+            <pubDate>Thu, 31 Dec 2026 09:20:57 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.50115">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>We show that pretrained generators do not need Gaussian noise, and that what does break them leads noise optimization to Muon. Optimizing the initial latent of a diffusion or flow model can raise a reward while degrading the sample, and existing methods counter this by enforcing Gaussianity. Yet...</description>
+        </item>
+        <item>
             <title>US Government Names Crypto Algorithms at Risk From AI Discoveries</title>
             <link>https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/</link>
             <guid>https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/</guid>
@@ -304,6 +349,15 @@
             <source url="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/">Security Week</source>
             <category>security</category>
             <description>Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.</description>
+        </item>
+        <item>
+            <title>Size Matters in Anomaly Detection, Especially for Small Defects</title>
+            <link>https://tldr.takara.ai/p/2612.49941</link>
+            <guid>https://tldr.takara.ai/p/2612.49941</guid>
+            <pubDate>Thu, 31 Dec 2026 07:07:33 +0000</pubDate>
+            <source url="https://tldr.takara.ai/p/2612.49941">HF Daily Papers</source>
+            <category>open-source</category>
+            <description>Trained and training-free anomaly detectors alike almost always use a $28 \times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide? Enlarging the input hits two obstacles: memory selection slows down sharply, and image AUROC, the...</description>
         </item>
         <item>
             <title>ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove</title>
@@ -360,24 +414,6 @@
             <description>The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek.</description>
         </item>
         <item>
-            <title>EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</title>
-            <link>https://tldr.takara.ai/p/2612.48915</link>
-            <guid>https://tldr.takara.ai/p/2612.48915</guid>
-            <pubDate>Wed, 30 Dec 2026 17:25:50 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.48915">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We...</description>
-        </item>
-        <item>
-            <title>Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Retinal OCT</title>
-            <link>https://tldr.takara.ai/p/2612.48884</link>
-            <guid>https://tldr.takara.ai/p/2612.48884</guid>
-            <pubDate>Wed, 30 Dec 2026 17:08:45 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.48884">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Retinal optical coherence tomography (OCT) classifiers frequently face incomplete spatial observations. Missing regions should neither be treated as low measured tissue intensity nor equated with acquired clinical evidence once statistically imputed. We introduce OCT-BRIDGE, a feature-space...</description>
-        </item>
-        <item>
             <title>Delays in Actions runner group updates</title>
             <link>https://www.githubstatus.com/incidents/2cybvqg9d47d</link>
             <guid>https://www.githubstatus.com/incidents/2cybvqg9d47d</guid>
@@ -394,33 +430,6 @@
             <source url="https://www.cloudflarestatus.com/incidents/0cff0oosv7m5">Cloudflare Status</source>
             <category>incidents</category>
             <description>Dec 30, 14:07 UTCResolved - This incident has been resolved.Dec 30, 13:23 UTCMonitoring - A fix has been implemented and we are monitoring the results.Dec 30, 10:01 UTCIdentified - The issue has been identified and a fix is being implemented.Dec 30, 08:49 UTCInvestigating - We have identified a...</description>
-        </item>
-        <item>
-            <title>An AI Emulator of State-of-the-Art Climate Models with Increased Agilities</title>
-            <link>https://tldr.takara.ai/p/2612.48496</link>
-            <guid>https://tldr.takara.ai/p/2612.48496</guid>
-            <pubDate>Wed, 30 Dec 2026 14:05:46 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.48496">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Climate projections from Earth system models remain computationally expensive, limiting exploration of emission scenarios and mechanistic understanding. Here we develop an AI-based climate emulator that replicates core capabilities of Coupled Model Intercomparison Project 6 (CMIP6) models through a...</description>
-        </item>
-        <item>
-            <title>Language Models Remember What They Are Trained to Hide</title>
-            <link>https://tldr.takara.ai/p/2612.48449</link>
-            <guid>https://tldr.takara.ai/p/2612.48449</guid>
-            <pubDate>Wed, 30 Dec 2026 13:35:17 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.48449">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Can two language models give identical answers across multiple query forms after an edit yet still retain different information about their earlier training? We train paired models from identical weights on opposite randomized assignments of synthetic facts, then impose an externally trained...</description>
-        </item>
-        <item>
-            <title>Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games</title>
-            <link>https://tldr.takara.ai/p/2612.48435</link>
-            <guid>https://tldr.takara.ai/p/2612.48435</guid>
-            <pubDate>Wed, 30 Dec 2026 13:22:29 +0000</pubDate>
-            <source url="https://tldr.takara.ai/p/2612.48435">HF Daily Papers</source>
-            <category>open-source</category>
-            <description>Game theory underpins many high-stakes applications---security, defense, resource allocation, auctions, and negotiation---yet practical deployment is blocked by a fundamental tension: models faithful enough to capture reality are typically intractable, while models simple enough to solve discard...</description>
         </item>
         <item>
             <title>NCSC statement on algorithms requiring post-quantum cryptography migration</title>
@@ -448,15 +457,6 @@
             <source url="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/">MIT Tech Review AI</source>
             <category>research</category>
             <description>One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor...</description>
-        </item>
-        <item>
-            <title>Here are the climate highs and lows of 2026</title>
-            <link>https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/</link>
-            <guid>https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/</guid>
-            <pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
-            <source url="https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/">MIT Tech Review AI</source>
-            <category>research</category>
-            <description>Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable...</description>
         </item>
     </channel>
 </rss>

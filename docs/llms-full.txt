@@ -6,6 +6,12 @@
 
 ## 2027-01-01
 
+### Elevated R2 Latency
+- Source: Cloudflare Status
+- Category: incidents
+- URL: https://www.cloudflarestatus.com/incidents/j3evxpmhjttq
+- Summary: Jan 1, 20:36 UTCMonitoring - A fix has been implemented and we are monitoring the results.Jan 1, 20:01 UTCInvestigating - Cloudflare has observed improved R2 request latency on several routes from Western Europe to North America and Asia-Pacific. Some R2 requests between Western Europe and North...
+
 ### AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
 - Source: The Hacker News
 - Category: security
@@ -177,17 +183,35 @@
 - URL: https://status.claude.com/incidents/69zc2j27fhhf
 - Summary: Dec 31, 19:32 UTC Update - A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first...
 
+### Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.50984
+- Summary: When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a...
+
 ### ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
 - Source: The Hacker News
 - Category: security
 - URL: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 - Summary: ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted...
 
+### TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.50431
+- Summary: Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers. We present TARJMAN, a parallel corpus of 35,287 Darija-MSA sentence pairs (206,670 Darija and 214,617...
+
 ### GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
 - Source: The Hacker News
 - Category: security
 - URL: https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
 - Summary: GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions...
+
+### Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.50230
+- Summary: Machine learning (ML) is widely used in research on building energy systems, but little is known about reproducibility and model evaluation practices in this field. Using a structured checklist, we assessed a stratified random sample of 215 journal articles published between 2017 and 2026 that...
 
 ### In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
 - Source: Security Week
@@ -213,6 +237,12 @@
 - URL: https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/
 - Summary: Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of...
 
+### Rather Than Enforcing Gaussianity, Optimize Noise with Muon
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.50115
+- Summary: We show that pretrained generators do not need Gaussian noise, and that what does break them leads noise optimization to Muon. Optimizing the initial latent of a diffusion or flow model can raise a reward while degrading the sample, and existing methods counter this by enforcing Gaussianity. Yet...
+
 ### Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
 - Source: The Hacker News
 - Category: security
@@ -236,6 +266,12 @@
 - Category: security
 - URL: https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
 - Summary: Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.
+
+### Size Matters in Anomaly Detection, Especially for Small Defects
+- Source: HF Daily Papers
+- Category: open-source
+- URL: https://tldr.takara.ai/p/2612.49941
+- Summary: Trained and training-free anomaly detectors alike almost always use a $28 \times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide? Enlarging the input hits two obstacles: memory selection slows down sharply, and image AUROC, the...
 
 ### ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove
 - Source: Pandaily
@@ -2997,40 +3033,4 @@
 - Category: security
 - URL: https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/
 - Summary: OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.
-
-### Kunlun Tech Releases Mureka V9.6, Says It Returns to No. 1 on Artificial Analysis Vocal Chart
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/kunlun-tech-mureka-v9-6-ai-music-model-artificial-analysis-vocal-chart
-- Summary: Kunlun Tech released Mureka V9.6, saying its vocal score on Artificial Analysis rose 67 points to No. 1 globally and its instrumental score rose 62 points to No. 2.
-
-### Wuxi's First Huawei Ascend 950DT Computing Cluster Goes Live in Liangxi Science and Technology City
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city
-- Summary: Wuxi's first intelligent computing cluster built on Huawei Ascend 950DT chips went live on December 21 in Liangxi Science and Technology City, serving local AI firms.
-
-### MiniMax 10x Team Partners With Four Domestic EDA Firms as M4 Designs Million-Gate Accelerator
-- Source: Pandaily
-- Category: chinese-ai
-- URL: https://pandaily.com/minimax-10x-team-four-domestic-eda-firms-m4-million-gate-accelerator
-- Summary: MiniMax's 10x team signed strategic deals with Empyrean, Primarius, Xpeedic and another domestic EDA firm, and says M4 reached 88.7% on its Analog Design Bench.
-
-### Material-Informed Agentic Framework for Unified STEM Image Restoration
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.36403
-- Summary: Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, including electron counting fluctuations, detector anomalies, and scan distortions. STEM image restoration requires suppressing these degradations while preserving atomic-column...
-
-### Non-Stationary Quantum Bandits under a Variation Budget
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.36392
-- Summary: We study stochastic multi-armed bandits whose mean rewards change over time. Quantum mean estimation can use fewer queries than classical sampling. It produces one estimate from many queries to the same arm. If the mean changes during the computation, the learner cannot give earlier queries less...
-
-### How Cut Layers and Protocols Shape the Generalization of Split Learning
-- Source: HF Daily Papers
-- Category: open-source
-- URL: https://tldr.takara.ai/p/2612.36372
-- Summary: We express each layer's update in split learning as a function of the cut. With matched initialization, stepsizes and randomness, we prove that exact updates preserve every iterate across cuts in Sequential Split Learning and Split Federated Learning V1 (SFL-V1). SFL-V2 averages only client...
 
